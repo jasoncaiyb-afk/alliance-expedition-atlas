@@ -1,0 +1,51 @@
+name: Verify handbook sync
+on: workflow_dispatch
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check the public revision on both sites
+        shell: python
+        run: |
+          import hashlib
+          import json
+          import time
+          import urllib.error
+          import urllib.request
+
+          primary = "https://alliance-expedition-atlas.yostar-8501.chatgpt.site"
+          contents = "https://api.github.com/repos/jasoncaiyb-afk/alliance-expedition-atlas/contents/data/editorial.json"
+          headers = {"User-Agent": "Alliance-Handbook-Sync-Check", "Cache-Control": "no-cache"}
+
+          def get(path, method="GET", accept="application/json"):
+              req = urllib.request.Request(path, method=method, headers={**headers, "Accept": accept})
+              try:
+                  with urllib.request.urlopen(req, timeout=20) as response:
+                      return response.status, response.read()
+              except urllib.error.HTTPError as error:
+                  return error.code, error.read()
+
+          status, raw = get(primary + "/api/sync-initialize", "POST")
+          if status != 200:
+              raise RuntimeError(f"Initialization returned {status}: {raw[:350]!r}")
+          init = json.loads(raw)
+          assert init["initialized"] and init["syncMode"] == "github"
+          status, _ = get(primary + "/api/edit", "POST")
+          assert status == 403, f"Anonymous edit returned {status}"
+
+          for attempt in range(4):
+              status, raw = get(primary + "/api/sync-status?probe=" + str(time.time_ns()))
+              assert status == 200
+              main = json.loads(raw)
+              status, data = get(contents + "?ref=main&check=" + str(time.time_ns()), accept="application/vnd.github.raw+json")
+              assert status == 200
+              snapshot = json.loads(data)
+              sha = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
+              if main["initialized"] and snapshot["initialized"] and main["revision"] == sha and main["generation"] == snapshot["generation"]:
+                  print(f"Confirmed revision {sha} and generation {main['generation']} on both sites. Anonymous writes denied.")
+                  break
+              time.sleep(2)
+          else:
+              raise RuntimeError("The public revisions did not match.")

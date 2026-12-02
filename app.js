@@ -23,15 +23,46 @@ function notify(t){let n=$('#toast');n.textContent=t;n.style.display='block';cle
 function modalOpen(title,body){$('#dialog-title').textContent=title;$('#dialog-body').innerHTML=body;if(!modal.open)modal.showModal()}
 $('#close').onclick=()=>modal.close();modal.onclick=e=>{if(e.target===modal)modal.close()};
 function overlay(){
- db=Object.fromEntries(groups.map(k=>[k,base[k].map(x=>({...x}))]));
- const dungeonIds=new Map(base.dungeons.map(d=>[d.name,String(d.id)]));for(const row of db.loot)row.dungeonId=row.dungeonId||dungeonIds.get(row.dungeon);
- const qMap=new Map(db.quests.map(q=>[String(q.id),q]));
- for(const d of db.dungeons){d.quests=(d.quests||[]).map(q=>{if(typeof q!=='object')return String(q);let id=String(q.id);qMap.set(id,{...(qMap.get(id)||{}),...q,id,zone:qMap.get(id)?.zone||q.zone||d.name});return id})}
- db.quests=[...qMap.values()];
- for(const k of groups){const rows=new Map(db[k].map(x=>[String(x.id),x]));for(const [id,patch] of Object.entries(changes[k]||{})){rows.set(id,{...(rows.get(id)||{}),...patch,id})}db[k]=[...rows.values()];index[k]=new Map(db[k].map(x=>[String(x.id),x]))}
+ db=Object.fromEntries(groups.map(group=>[group,base[group].map(row=>({...row,id:String(row.id)}))]));
+ const originalDungeonIds=new Map(db.dungeons.map(dungeon=>[dungeon.name,dungeon.id]));
+ const questsById=new Map(db.quests.map(quest=>[quest.id,quest]));
+ for(const dungeon of db.dungeons){
+   dungeon.quests=(dungeon.quests||[]).map(quest=>{
+     if(typeof quest!=='object')return String(quest);
+     const id=String(quest.id), previous=questsById.get(id);
+     questsById.set(id,{...previous,...quest,id,zone:previous?.zone||quest.zone||dungeon.name});
+     return id;
+   });
+ }
+ db.quests=[...questsById.values()];
+ for(const group of groups){
+   const rows=new Map(db[group].map(row=>[row.id,row]));
+   for(const [id,patch] of Object.entries(changes[group]||{})){
+     const original=rows.get(id);
+     if(original||patch.name)rows.set(id,{...original,...patch,id});
+   }
+   db[group]=[...rows.values()];
+   index[group]=rows;
+ }
  db.routes.sort((a,b)=>Number(a.min||0)-Number(b.min||0)||Number(a.max||60)-Number(b.max||60));
- for(const row of db.loot){const d=index.dungeons.get(String(row.dungeonId));if(d)row.dungeon=d.name}
- allQuests=db.quests;for(const q of allQuests){for(const pid of new Set([q.parent,...(q.parents||[])].filter(Boolean))){const d=index.dungeons.get(pid);if(d&&!d.quests.includes(q.id))d.quests=[...d.quests,q.id]}}
+ const currentDungeonIds=new Map(db.dungeons.map(dungeon=>[dungeon.name,dungeon.id]));
+ for(const row of db.loot){
+   const patch=changes.loot?.[row.id];
+   // Old patches identify a move by name; newer patches carry the destination ID.
+   const oldMove=patch?.dungeon && !patch.dungeonId
+     ? currentDungeonIds.get(patch.dungeon)||originalDungeonIds.get(patch.dungeon) : undefined;
+   row.dungeonId=String(oldMove||row.dungeonId||originalDungeonIds.get(row.dungeon)||currentDungeonIds.get(row.dungeon)||'');
+   const parent=index.dungeons.get(row.dungeonId);
+   if(parent)row.dungeon=parent.name;
+ }
+ for(const dungeon of db.dungeons)dungeon.quests=[...new Set((dungeon.quests||[]).map(String))];
+ allQuests=db.quests;
+ for(const quest of allQuests){
+   for(const id of new Set([quest.parent,...(quest.parents||[])].filter(Boolean).map(String))){
+     const dungeon=index.dungeons.get(id);
+     if(dungeon&&!dungeon.quests.includes(quest.id))dungeon.quests.push(quest.id);
+   }
+ }
 }
 function groupLink(g,id){if(g==='quests')return href('quest',id);if(g==='loot'||g==='gear')return href('item',g+':'+id);return href(g==='routes'?'route':'dungeon',id)}
 function navigate(){const raw=location.hash.slice(1).split('/');let id;try{id=decodeURIComponent(raw.slice(1).join('/'))}catch{id=''}const next={view:raw[0]||'home',id};if(current?.view!==next.view||current?.id!==id){filter=next.view==='progress'?{pending:true}:{};page=1}current=next;if(modal.open)modal.close();render();window.scrollTo({top:0,behavior:'instant'})}
@@ -90,12 +121,17 @@ $('#search-open').onclick=openSearch;document.addEventListener('keydown',e=>{if(
 async function openHandbook() {
   try {
     const names = [...groups, 'coverage'];
-    const entries = await Promise.all(names.map(async name => {
+    const baseEntries = Promise.all(names.map(async name => {
       const response = await fetch('./data/' + name + '.json');
       if (!response.ok) throw new Error('资料暂时无法读取。');
       return [name, await response.json()];
     }));
+    const [entries, editorial] = await Promise.all([baseEntries, editorialReader.read()]);
     base = Object.fromEntries(entries);
+    changes = editorial.changes;
+    const notice = document.getElementById('editorial-notice');
+    notice.textContent = editorial.notice;
+    notice.hidden = !editorial.notice;
     overlay();
     window.addEventListener('hashchange', navigate);
     navigate();
