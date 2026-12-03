@@ -217,10 +217,17 @@ local function checkGuide(guide)
     if guide.image then check(textureExists(guide.image),"map path "..guide.image) end
     if guide.pin then check(guide.pin.x>=0 and guide.pin.x<=1 and guide.pin.y>=0 and guide.pin.y<=1,"normalized map pin") end
     for _,page in ipairs(guide.pages or {}) do check(textureExists(page.image),"map page "..page.image) end
+    for _,override in pairs(guide.byDungeon or {}) do checkGuide(override) end
 end
 for _,d in ipairs(ns.dungeons) do
-    checkGuide((ns.dungeonMaps or {})[d.id] or {})
-    for _,q in ipairs(d.quests) do checkGuide((ns.objectives or {})[q.id] or {}) end
+    local map=ns.dungeonMaps[d.id]
+    check(map and map.image and #map.pages>0,"catalogued dungeon has at least one map")
+    checkGuide(map)
+    for _,q in ipairs(d.quests) do
+        local guide=ns.objectives[q.id]
+        check(guide and type(guide.text)=="string" and #guide.text>0,"quest hint for "..q.id)
+        checkGuide(guide)
+    end
 end
 local custom = {id="qa",name="测试",quests={
     {id=100001,name="联盟天裔",raceMask=4294967296,start="A"},
@@ -241,4 +248,20 @@ check(filter[100003].status=="待交付","active alias recognized")
 who.race,who.faction=96,"Horde"
 filter=customRows()
 check(filter[100002] and not filter[100001],"other 64-bit race")
+who.race,who.class,who.faction=5,2,"Horde"
+active,completed,ready={},{},{}
+local moonbladeTargets=0
+for _,d in ipairs(ns.dungeons) do
+    local g=ns.objectives[95036].byDungeon[d.id]
+    for _,q in ipairs(d.quests) do
+        if q.id==95036 then
+            moonbladeTargets=moonbladeTargets+1
+            check(ns.Select(d.id),"select shared quest dungeon")
+            local node=sub(row("route-95036"),95036)
+            check(g and node.objective==g.text,"location hint belongs to selected dungeon")
+            if g.image and g.image:find("sfk_top") then check(node.objective:find("银锭",1,true),"Shadowfang item in correct room") end
+        end
+    end
+end
+check(moonbladeTargets==3,"all three Moonkissed Blade target dungeons")
 print(string.format("PASS: %d assertions; %d dungeon/faction/class combinations; %d multi-step groups. Native Lua 5.1 add-on entry points and simulated client UI events.",checks,combinations,grouped))
