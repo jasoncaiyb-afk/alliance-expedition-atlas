@@ -20,6 +20,7 @@ for line in toc.splitlines():
         assert (root / line).is_file(), line
 maps = list((root / "Maps").glob("*.tga")) + list((root / "Maps").glob("*.blp"))
 assert len(maps) >= 1
+assert (root / "Maps" / "LICENSE-DATA.md").is_file()
 for path in maps:
     b = path.read_bytes()
     if path.suffix == ".blp":
