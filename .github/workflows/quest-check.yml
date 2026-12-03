@@ -1,0 +1,22 @@
+name: Dungeon quest add-on simulation
+on:
+  push:
+    branches:
+      - 'checks/forever-dungeon-quests-1.1.0-*'
+permissions:
+  contents: read
+jobs:
+  simulation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lua 5.1
+        run: |
+          sudo apt-get -qq update
+          sudo apt-get -qy install lua5.1
+      - name: Verify the installable ZIP, every map, the game entry point and simulated quest events
+        run: |
+          python3 qa/package.py ForeverDungeonQuests-1.1.0.zip "$RUNNER_TEMP/fdq-test"
+          cd "$RUNNER_TEMP/fdq-test/ForeverDungeonQuests"
+          lua5.1 "$GITHUB_WORKSPACE/qa/check.lua"
