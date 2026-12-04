@@ -34,6 +34,7 @@ function methods:Show() self.visible = true end
 function methods:Hide() self.visible = false end
 function methods:IsShown() return self.visible end
 function methods:SetShown(v) self.visible = v end
+function methods:SetEnabled(v) self.enabled=v end
 function methods:SetSize(w,h) self.width,self.height=w,h end
 function methods:SetWidth(w) self.width=w end
 function methods:SetHeight(h) self.height=h end
@@ -77,7 +78,7 @@ local function find(test)
     for _,f in ipairs(frames) do if visible(f) and test(f) then return f end end
 end
 local function click(f)
-    assert(f and f.scripts.OnClick,"interactive element missing")
+    assert(f and f.enabled~=false and f.scripts.OnClick,"interactive element missing or disabled")
     f.scripts.OnClick(f)
 end
 local function snapshot() return ns.Snapshot(ns.Selected()) end
@@ -174,13 +175,46 @@ for _,choice in ipairs({96377,96379}) do
 end
 check(ns.Select("scholomance"),"select Scholomance")
 completed={[8961]=true}
-r=row("valthalaks-amulet")
-check(focus(r).id==8965,"priest's next objective after the fire lord")
+check(not row("valthalaks-amulet"),"old dungeon set progress must not restore the retired group")
 completed={}
+questCommand("通灵学院")
+local plagueKey="plagued-hatchlings"
+click(find(function(f) return f.questID==plagueKey end))
+local function plagueMap() return find(function(f) return f.expandedID==plagueKey end) end
+local function verifyFloor(filename,label)
+    local view=plagueMap()
+    check(visible(view.map) and view.pageLabel.caption==label,"visible Scholomance map and floor number")
+    check(view.map.texture.texturePath=="Interface\\AddOns\\ForeverDungeonQuests\\Maps\\TGA\\"..filename,
+        "explicit Scholomance texture for "..label)
+end
+verifyFloor("scholomance.tga","1 / 2")
+-- QuestieDB Forever v1.1.9: descendants of the sixteen class/faction T0.5 starters.
+local retired = { [8977]=true, [8978]=true, [9032]=true,
+                  [96075]=true, [96076]=true, [96087]=true, [96088]=true }
+for _,range in ipairs({{8905,8970},{8985,8992},{8994,9022}}) do
+    for id=range[1],range[2] do retired[id]=true end
+end
+for id in pairs(retired) do
+    check(not ns.chainQuests[id] and not ns.questNames[id] and not ns.objectives[id],
+        "retired quest remains in add-on details: "..id)
+end
+check(plagueMap().prevPage.enabled==false and plagueMap().nextPage.enabled,"first-floor navigation")
+click(plagueMap().nextPage)
+verifyFloor("scholomance_2.tga","2 / 2")
+check(plagueMap().prevPage.enabled and plagueMap().nextPage.enabled==false,"last-floor navigation")
+click(plagueMap().mapToggle)
+check(plagueMap().mapToggle.caption=="返回步骤","zoom Scholomance")
+verifyFloor("scholomance_2.tga","2 / 2")
+click(plagueMap().prevPage)
+verifyFloor("scholomance.tga","1 / 2")
+click(plagueMap().mapToggle)
+verifyFloor("scholomance.tga","1 / 2")
 for _,d in ipairs(ns.dungeons) do
     local owners={}
+    for _,q in ipairs(d.quests) do check(not retired[q.id],"retired dungeon quest: "..q.id) end
     for _,g in ipairs(ns.chainsByDungeon[d.id] or {}) do
         grouped=grouped+1
+        for _,id in ipairs(g.steps) do check(not retired[id],"retired chain step: "..id) end
         for _,id in ipairs(g.members) do check(not owners[id],"duplicate member "..id.." in "..d.id); owners[id]=g end
     end
     for _,faction in ipairs({"Alliance","Horde"}) do
@@ -205,13 +239,12 @@ for _,d in ipairs(ns.dungeons) do
 end
 check(#ns.dungeons==28 and combinations==504,"28 dungeons x 2 factions x 9 classes")
 local function textureExists(path)
-    local short=path:match("^Interface\\AddOns\\ForeverDungeonQuests\\Maps\\([%w_%-%.]+)$")
+    local short=path:match("^Interface\\AddOns\\ForeverDungeonQuests\\Maps\\TGA\\([%w_%-]+%.tga)$")
     if not short then return false end
-    for _,ext in ipairs({"",".blp",".tga"}) do
-        local file=io.open("Maps/"..short..ext,"rb")
-        if file then file:close(); return true end
-    end
-    return false
+    local file=io.open("Maps/TGA/"..short,"rb")
+    if not file then return false end
+    file:close()
+    return true
 end
 local function checkGuide(guide)
     if guide.image then check(textureExists(guide.image),"map path "..guide.image) end
