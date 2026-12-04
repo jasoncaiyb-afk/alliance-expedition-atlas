@@ -1,0 +1,251 @@
+[
+  {
+    "id": "uldaman",
+    "name": "奥达曼",
+    "source": "https://lvren.fun/zh/dungeons/uldaman",
+    "sources": [
+      "https://github.com/ezwow-addons/EzWoW-DungeonRouteGuide/tree/3dcbcff842dc59ec61fdcab6a88ec997679e6c1d"
+    ],
+    "note": "守护者大厅有两条通道接到下层。图中从 B 转入下层，沿外侧环廊绕至中央祭坛。A 是另一处上下层连接。",
+    "steps": [
+      "荒芜之地北部（35.2，10.3）进遗迹，先找鲁维罗什与失踪的矮人。联盟可向巴尔洛戈接任务。",
+      "取鲁维罗什的杖柄与巴尔洛戈箱内的徽章合成法杖，去地图室开启艾隆纳亚。",
+      "穿过黑曜石哨兵、古代的石头看守者所在大厅，再去加加恩与格瑞姆洛克处。",
+      "沿 B 转入卡兹格罗斯之座，顺环廊抵达中央祭坛，唤醒阿扎达斯。结束后进后厅调查诺甘农圆盘。"
+    ],
+    "width": 1840,
+    "height": 1340
+  },
+  {
+    "id": "zul_farrak",
+    "name": "祖尔法拉克",
+    "source": "https://lvren.fun/zh/dungeons/zulfarrak",
+    "sources": [
+      "https://github.com/ezwow-addons/EzWoW-DungeonRouteGuide/tree/3dcbcff842dc59ec61fdcab6a88ec997679e6c1d"
+    ],
+    "note": "进城先辨认东侧洞穴、西北金字塔和西侧水池。守完台阶让维格利炸门，再进酋长庭院。",
+    "steps": [
+      "从塔纳利斯西北（39.0，20.0）进入，沿南门街道向北。安图苏尔在东侧洞穴，塞卡与巫医在北面。",
+      "抵达西北金字塔，拿刽子手的钥匙开笼，守住阶顶。耐克鲁姆会随最后一批敌人出现。",
+      "等维格利炸门再处理布莱中士。西侧水池可找水占师，携祖尔法拉克之槌可以敲锣召唤加兹瑞拉。",
+      "从炸开的门进入酋长庭院，击败卢兹鲁与乌克兹·沙顶。"
+    ],
+    "width": 1840,
+    "height": 1340
+  },
+  {
+    "id": "maraudon",
+    "name": "玛拉顿",
+    "source": "https://lvren.fun/zh/dungeons/maraudon",
+    "sources": [
+      "https://github.com/ezwow-addons/EzWoW-DungeonRouteGuide/tree/3dcbcff842dc59ec61fdcab6a88ec997679e6c1d"
+    ],
+    "note": "橙翼拿魔棒，紫翼拿钻石。双翼材料在塞雷布拉斯处合成节杖，随后沿瀑布深入公主所在的岛台。",
+    "steps": [
+      "由凄凉之地长矛谷（38.0，58.0）进入洞穴，按水晶颜色选门。橙翼诺克赛恩掉魔棒，之后是锐刺鞭笞者。",
+      "紫翼找维利塔恩取钻石。在两翼汇合处击败被诅咒的塞雷布拉斯，带齐魔棒和钻石可跟随仪式取得节杖。",
+      "沿地歌瀑布进入后半区。兰斯利德、工匠吉兹洛克各在支路，队伍可按需前往。",
+      "循通道登上岛台挑战瑟莱德丝公主。洛特格里普在台下水道，击败公主后可再下水。"
+    ],
+    "width": 1840,
+    "height": 1340
+  },
+  {
+    "id": "alcaz_prison",
+    "name": "奥卡兹监狱",
+    "source": "https://lvren.fun/zh/dungeons/alcaz-prison",
+    "sources": [
+      "https://github.com/ezwow-addons/EzWoW-DungeonRouteGuide/tree/3dcbcff842dc59ec61fdcab6a88ec997679e6c1d"
+    ],
+    "note": "上下层通道在俯视图中互相重叠。先打上层女王和狱监，拿钥匙后从 A 下楼，回程再去质问者。",
+    "steps": [
+      "从尘泥沼泽奥卡兹岛（75.0，15.0）进大楼地下室，直走去西侧大厅打海潮主母卡扎斯。",
+      "回上层十字路口，转入南侧牢区击败狱监雷克斯，拾取钥匙圈。",
+      "回岔口去北侧的 A，开门下楼，依次打清道夫卡特琳娜和烈焰咆哮者。",
+      "在下层囚犯处接任务，沿 A 原路上楼，去上层审讯室打质问者，取得镣铐钥匙再返回囚犯处。"
+    ],
+    "width": 1840,
+    "height": 1340
+  },
+  {
+    "id": "sunken_temple",
+    "name": "沉没的神庙",
+    "source": "https://lvren.fun/zh/dungeons/sunken-temple",
+    "sources": [
+      "https://utils.im/en/wowforever/dungeons/sunken-temple",
+      "https://foreverlevels.com/dungeons/sunken-temple"
+    ],
+    "note": "三张分层图分别画出蛇像环廊、守卫露台和龙区。绿菱形表示蛇像点亮顺序。",
+    "steps": [
+      "进门偏右下到蛇形回廊，按南、北、西南、东南、西北、东北点蛇像。下池底完成神像或祭坛任务，再原路回岔厅。",
+      "从入口前左上楼清六座露台，回岔厅走最左通道进入中层。",
+      "从龙区大厅东南口去找预言者，原路折返，再经大厅双龙、南廊双龙到伊兰尼库斯。带召唤物的队伍可顺走西翼哈卡支线。"
+    ],
+    "width": 4608,
+    "height": 3280
+  },
+  {
+    "id": "blackrock_depths",
+    "name": "黑石深渊",
+    "source": "https://foreverlevels.com/dungeons/blackrock-depths",
+    "sources": [
+      "https://utils.im/en/wowforever/dungeons/blackrock-depths",
+      "https://lvren.fun/zh/dungeons/blackrock-depths"
+    ],
+    "note": "实线是无钥匙的首趟路线，虚线通往暗炉城和王座。两幅图之间按同字母换层。",
+    "steps": [
+      "无暗炉钥匙时从右侧监区进入，经过竞技场去工艺厅找弗诺斯，再回神殿雕像交铁胆换钥匙。",
+      "做温德索尔线可在牢房见元帅。推进到收集情报这一步后，到将军和傀儡统帅处取齐物品，回监区继续。",
+      "去王座的队伍从兵营穿过制造厂和黑铁酒吧，经七贤之墓进入讲学厅，点亮两座火盆再去见大帝。"
+    ],
+    "width": 4608,
+    "height": 3280
+  },
+  {
+    "id": "dire_maul_east",
+    "name": "厄运之槌：东",
+    "source": "https://lvren.fun/zh/dungeons/dire-maul-east",
+    "sources": [
+      "https://github.com/ezwow-addons/EzWoW-DungeonRouteGuide/tree/3dcbcff842dc59ec61fdcab6a88ec997679e6c1d"
+    ],
+    "note": "穿过上层回廊，去花园找老铁皮开门。",
+    "steps": [
+      "从东入口上层回廊出发。若要月牙钥匙，与沿路停下的普希林对话，追到上层大厅东端的平台。",
+      "从大厅下到祭坛区，击败瑟雷姆·刺蹄。水池的海多斯博恩和上层的蕾瑟塔蒂丝可随队伍任务安排。",
+      "回到花园与老铁皮对话，等他打开大门，沿路下坡去找奥兹恩。《魔藤碎片》在尾王身后完成。"
+    ],
+    "width": 1900,
+    "height": 2518
+  },
+  {
+    "id": "blackmaw_hold",
+    "name": "黑喉要塞",
+    "source": "https://lvren.fun/zh/dungeons/blackmaw-hold",
+    "sources": [
+      "https://github.com/ezwow-addons/EzWoW-DungeonRouteGuide/tree/3dcbcff842dc59ec61fdcab6a88ec997679e6c1d"
+    ],
+    "note": "外场、石窟和洞穴分图显示。相同字母对应通道两端，F 是落水点，H 通向可选侧室。",
+    "steps": [
+      "从艾萨拉熊首门进本，外场先走 A 到石窟找枯颌，原路回到外场。桥下的不屈的白骨之吻是爪牙任务的另一目标。",
+      "从 B 进洞，经 C 到中央坡道。走 D 去不羁之魂，回来后从 E 到血鬃房间，再折回黑喉巨兽。沿主洞可采任务所需的根帽。",
+      "队伍到齐后从 F 落水，过 G 去瓦罗克斯·暗蹄。底层侧室 H 属于支路。"
+    ],
+    "width": 2880,
+    "height": 4968
+  },
+  {
+    "id": "lower_blackrock_spire",
+    "name": "黑石塔下层",
+    "source": "https://foreverlevels.com/dungeons/lower-blackrock-spire",
+    "sources": [
+      "https://github.com/Checkov23/ForeverDungeonRoutes/tree/c5e94104ebee79c790fd0b3ce8ec8f7cf6137c23",
+      "https://lvren.fun/zh/dungeons/lower-blackrock-spire"
+    ],
+    "note": "六层总图按 A 至 H 的行走顺序串起。入口与乌洛克虽在同一层，需按路线绕行。",
+    "steps": [
+      "从公共入口走正中的下楼梯，落到底层转右。到桥区过吊桥找欧莫克，打完沿原桥折返。",
+      "从桥区返回后，沿俯瞰巨魔区的平台去比修所在的侧台接任务，再下到沃恩处，从底层绕往蛛巢。",
+      "要召唤乌洛克，让一名队员收好欧莫克的头颅和桥区武器架上的尖锐长矛，到第四层 F 标记的贡品堆旁使用头颅。",
+      "从哈雷肯之巢向上，到战斗之厅过桥，进入东侧方厅找维姆萨拉克。要找军需官须先走第五层东侧的死路并折返。"
+    ],
+    "width": 1501,
+    "height": 2317
+  },
+  {
+    "id": "dire_maul_north",
+    "name": "厄运之槌：北",
+    "source": "https://lvren.fun/zh/dungeons/dire-maul-north",
+    "sources": [
+      "https://github.com/ezwow-addons/EzWoW-DungeonRouteGuide/tree/3dcbcff842dc59ec61fdcab6a88ec997679e6c1d"
+    ],
+    "note": "在入口约好全清或贡品，沿庭院向戈多克王座推进。",
+    "steps": [
+      "从北门进场。全清队按图寻找各首领；贡品队绕开摩尔达与克雷格，等芬古斯离开箱子，拿戈多克庭院钥匙。",
+      "到俘虏诺特一带，贡品队用冰霜之油、瑟银零件修理陷阱，困住斯里基克，再穿食人魔装引开克罗卡斯。",
+      "进入王座后击败戈多克大王。要拿完整贡品就留下沿途守卫和观察者克鲁什，战后与米兹勒对话。"
+    ],
+    "width": 1900,
+    "height": 2518
+  },
+  {
+    "id": "dire_maul_west",
+    "name": "厄运之槌：西",
+    "source": "https://lvren.fun/zh/dungeons/dire-maul-west",
+    "sources": [
+      "https://github.com/ezwow-addons/EzWoW-DungeonRouteGuide/tree/3dcbcff842dc59ec61fdcab6a88ec997679e6c1d"
+    ],
+    "note": "沿庭院和监狱外环关闭五座水晶塔，再进图书馆。",
+    "steps": [
+      "带上月牙钥匙或准备其他开门手段。进西门先清花园水晶塔周围的守卫，再去特迪斯·扭木处。",
+      "上层还有两座塔，监狱外环另有两座；分别清掉塔旁的奥术守卫。图中 6 只标花园的一座塔。",
+      "确认五座塔全部熄灭后进入监狱中央找伊莫塔尔，再返回图书馆找托塞德林王子。带书或圣典的队员可在馆内交任务。"
+    ],
+    "width": 1900,
+    "height": 2518
+  },
+  {
+    "id": "scholomance",
+    "name": "通灵学院",
+    "source": "https://lvren.fun/zh/dungeons/scholomance",
+    "sources": [
+      "https://utils.im/en/wowforever/dungeons/scholomance",
+      "https://foreverlevels.com/dungeons/scholomance"
+    ],
+    "note": "四层地图用字母标出楼梯两端。D1 至 D4 是四张地契的位置，蓝色点划线标出取钥匙后的回程。",
+    "steps": [
+      "从一层圣物厅过北门到二层召唤大厅，沿路可取南海镇和塔伦米尔地契；在南段顺路做龙崽任务。",
+      "沿 C 进入骨库，打血骨傀儡拿观察室钥匙。沿 C 原路上楼穿回长厅，向东过桥开门。",
+      "从观察室南梯 D 去霜语实验室，东梯 E 去教授和上层教室。上下层六间教室首领清完后，回下层大厅中央找院长。"
+    ],
+    "width": 2805,
+    "height": 4026
+  },
+  {
+    "id": "shapers_terrace",
+    "name": "塑造者之台",
+    "source": "https://lvren.fun/zh/dungeons/shapers-terrace",
+    "sources": [
+      "https://github.com/ezwow-addons/EzWoW-DungeonRouteGuide/tree/3dcbcff842dc59ec61fdcab6a88ec997679e6c1d"
+    ],
+    "note": "图中 1、3、5、7 号是四色水晶面板，10 号是中央岛终点。巡逻首领的标记用来认区域。",
+    "steps": [
+      "从西侧高台下水，靠南岸上坡。在废营地找被啃过的日记，可接「可消化的研究」。",
+      "沿图依次走西南红泉、西北高地、北侧丛林和毒脊旁的焦油池。队伍每种颜色备齐 15 枚水晶，操作面板并清理召唤首领。",
+      "最后从北侧引道进入中央岛找娜娜亚。「绘制前路」按地标测绘，可单独完成。"
+    ],
+    "width": 2880,
+    "height": 3762
+  },
+  {
+    "id": "stratholme_main",
+    "name": "斯坦索姆：正门",
+    "source": "https://lvren.fun/zh/dungeons/stratholme-living",
+    "sources": [
+      "https://github.com/ezwow-addons/EzWoW-DungeonRouteGuide/tree/3dcbcff842dc59ec61fdcab6a88ec997679e6c1d"
+    ],
+    "note": "从国王广场穿过火场，沿十字军广场进入血色堡垒。",
+    "steps": [
+      "由东瘟疫之地西北的正门进国王广场。街区可做信使、店铺和邮箱支线；稀有怪只标一个参考位置。",
+      "到十字军广场，留意堡垒外的悲惨的提米。通往血色堡垒的门需血色十字军钥匙或相应开锁手段。",
+      "堡垒内可转去炮台找威利。另一侧的档案室有加尔福特、《档案管理员》和《爱与家庭》目标；最后去大厅找巴纳扎尔。"
+    ],
+    "width": 1900,
+    "height": 1779
+  },
+  {
+    "id": "stratholme_service",
+    "name": "斯坦索姆：侧门",
+    "source": "https://lvren.fun/zh/dungeons/stratholme-undead",
+    "sources": [
+      "https://github.com/ezwow-addons/EzWoW-DungeonRouteGuide/tree/3dcbcff842dc59ec61fdcab6a88ec997679e6c1d"
+    ],
+    "note": "清完三座通灵塔内的侍僧，屠宰广场才会开放。",
+    "steps": [
+      "从东墙大门进入侧门，准备城市大门钥匙或开锁手段。做限时救人时，开启相关闸门后计时开始。",
+      "从街区逐一清掉奈鲁布恩坎、安娜丝塔丽男爵夫人和苍白的玛勒基。每座塔都要进门清光图萨丁侍僧。",
+      "屠宰广场开放后，清掉憎恶，等拉姆斯登及后续伏击。进屠宰场内室找瑞文戴尔男爵，有相应任务可在房内完成《米奈希尔的礼物》。"
+    ],
+    "width": 1900,
+    "height": 1824
+  }
+]

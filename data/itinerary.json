@@ -1,0 +1,3265 @@
+[
+  {
+    "id": "level-40-44",
+    "name": "河林进要塞，荒芜之地进奥达曼",
+    "min": 40,
+    "max": 44,
+    "summary": "在河林就打克罗多克，靠近铁炉堡就去奥达曼。按队伍的集合点选一条，等人时清门外任务。",
+    "auctionPrep": [
+      {
+        "questId": "96081",
+        "group": "河林",
+        "items": [
+          {
+            "id": "4338",
+            "name": "魔纹布",
+            "qty": 20,
+            "source": "https://wuxianwow.com/item/4338"
+          }
+        ],
+        "mode": "turnin",
+        "note": "完成《拯救阳光林地》后，在法霍德要塞交给洛利修士。",
+        "source": "https://wuxianwow.com/quest/96081"
+      },
+      {
+        "questId": "94981",
+        "group": "河林",
+        "items": [
+          {
+            "id": "4304",
+            "name": "厚皮",
+            "qty": 4,
+            "source": "https://wuxianwow.com/item/4304"
+          },
+          {
+            "id": "3575",
+            "name": "铁锭",
+            "qty": 12,
+            "source": "https://wuxianwow.com/item/3575"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先完成副本任务《克罗多克铸件》，再到法霍德要塞找阿尔方斯·杜马斯交材料。",
+        "source": "https://wuxianwow.com/quest/94981"
+      },
+      {
+        "questId": "705",
+        "group": "荒芜之地",
+        "items": [
+          {
+            "id": "4611",
+            "name": "蓝珍珠",
+            "qty": 9,
+            "source": "https://wuxianwow.com/item/4611"
+          }
+        ],
+        "mode": "turnin",
+        "note": "和《烧烤秃鹰翅膀》在同一营地交给里格弗兹，买齐可省掉去荆棘谷潜水的路程。",
+        "source": "https://wuxianwow.com/quest/705"
+      },
+      {
+        "questId": "703",
+        "group": "荒芜之地",
+        "items": [
+          {
+            "id": "3404",
+            "name": "秃鹫的翅膀",
+            "qty": 4,
+            "source": "https://wuxianwow.com/item/3404"
+          }
+        ],
+        "mode": "turnin",
+        "note": "给里格弗兹交生的“秃鹫的翅膀”。料理成品不能交。",
+        "source": "https://wuxianwow.com/quest/703"
+      },
+      {
+        "questId": "713",
+        "group": "荒芜之地",
+        "items": [
+          {
+            "id": "3829",
+            "name": "冰霜之油",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/3829"
+          }
+        ],
+        "mode": "turnin",
+        "note": "把冰霜之油交给鲁特维尔·沃拉图斯，随即能接交陀螺仪的下一步。",
+        "source": "https://wuxianwow.com/quest/713"
+      },
+      {
+        "questId": "714",
+        "group": "荒芜之地",
+        "items": [
+          {
+            "id": "4389",
+            "name": "发条式同步协调陀螺仪",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/4389"
+          }
+        ],
+        "mode": "turnin",
+        "note": "完成《至关重要的冷却剂》后，在同一个营地交给鲁特维尔·沃拉图斯。",
+        "source": "https://wuxianwow.com/quest/714"
+      },
+      {
+        "questId": "715",
+        "group": "荒芜之地",
+        "items": [
+          {
+            "id": "929",
+            "name": "治疗药水",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/929"
+          },
+          {
+            "id": "3823",
+            "name": "次级隐形药水",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/3823"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先交陀螺仪，再问旁边的卢希恩·枪穗是否提供这一步。治疗药水要买普通款。",
+        "source": "https://wuxianwow.com/quest/715"
+      },
+      {
+        "questId": "716",
+        "group": "荒芜之地",
+        "items": [
+          {
+            "id": "2868",
+            "name": "青铜花纹护腕",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/2868"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先做完三步同名的《研究石元素》，再找卢希恩·枪穗。买到护腕后留在背包里，别先穿上。",
+        "source": "https://wuxianwow.com/quest/716"
+      },
+      {
+        "questId": "339",
+        "group": "荆棘谷",
+        "items": [
+          {
+            "id": "2725",
+            "name": "荆棘谷的青山 - 第1页",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/2725"
+          },
+          {
+            "id": "2728",
+            "name": "荆棘谷的青山 - 第4页",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/2728"
+          },
+          {
+            "id": "2730",
+            "name": "荆棘谷的青山 - 第6页",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/2730"
+          },
+          {
+            "id": "2732",
+            "name": "荆棘谷的青山 - 第8页",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/2732"
+          }
+        ],
+        "mode": "turnin",
+        "note": "在奈辛瓦里营地接《荆棘谷的青山》，按页码补缺，交给巴尼尔·石罐。",
+        "source": "https://wuxianwow.com/quest/339"
+      },
+      {
+        "questId": "340",
+        "group": "荆棘谷",
+        "items": [
+          {
+            "id": "2734",
+            "name": "荆棘谷的青山 - 第10页",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/2734"
+          },
+          {
+            "id": "2735",
+            "name": "荆棘谷的青山 - 第11页",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/2735"
+          },
+          {
+            "id": "2738",
+            "name": "荆棘谷的青山 - 第14页",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/2738"
+          },
+          {
+            "id": "2740",
+            "name": "荆棘谷的青山 - 第16页",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/2740"
+          }
+        ],
+        "mode": "turnin",
+        "note": "在奈辛瓦里营地接《荆棘谷的青山》，按页码补缺，交给巴尼尔·石罐。",
+        "source": "https://wuxianwow.com/quest/340"
+      },
+      {
+        "questId": "341",
+        "group": "荆棘谷",
+        "items": [
+          {
+            "id": "2742",
+            "name": "荆棘谷的青山 - 第18页",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/2742"
+          },
+          {
+            "id": "2744",
+            "name": "荆棘谷的青山 - 第20页",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/2744"
+          },
+          {
+            "id": "2745",
+            "name": "荆棘谷的青山 - 第21页",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/2745"
+          },
+          {
+            "id": "2748",
+            "name": "荆棘谷的青山 - 第24页",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/2748"
+          }
+        ],
+        "mode": "turnin",
+        "note": "在奈辛瓦里营地接《荆棘谷的青山》，按页码补缺，交给巴尼尔·石罐。",
+        "source": "https://wuxianwow.com/quest/341"
+      },
+      {
+        "questId": "342",
+        "group": "荆棘谷",
+        "items": [
+          {
+            "id": "2749",
+            "name": "荆棘谷的青山 - 第25页",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/2749"
+          },
+          {
+            "id": "2750",
+            "name": "荆棘谷的青山 - 第26页",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/2750"
+          },
+          {
+            "id": "2751",
+            "name": "荆棘谷的青山 - 第27页",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/2751"
+          }
+        ],
+        "mode": "turnin",
+        "note": "在奈辛瓦里营地接《荆棘谷的青山》，按页码补缺，交给巴尼尔·石罐。",
+        "source": "https://wuxianwow.com/quest/342"
+      },
+      {
+        "questId": "204",
+        "group": "荆棘谷",
+        "items": [
+          {
+            "id": "2633",
+            "name": "密林药剂",
+            "qty": 7,
+            "source": "https://wuxianwow.com/item/2633"
+          }
+        ],
+        "mode": "partial",
+        "note": "密林药剂可以买。还要亲自去库尔森营地取一份毒草汁液，再回反抗军营地交给尤瓦中士。",
+        "source": "https://wuxianwow.com/quest/204"
+      },
+      {
+        "questId": "79236",
+        "group": "荆棘谷",
+        "items": [
+          {
+            "id": "4600",
+            "name": "樱桃酒",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/4600"
+          }
+        ],
+        "mode": "partial",
+        "note": "完成《逍遥法外》后，将酒送到藏宝海湾给托卡尔，留下听她讲故事。樱桃酒也能在酒商处买。",
+        "source": "https://wuxianwow.com/quest/79236"
+      },
+      {
+        "questId": "2199",
+        "group": "奥达曼",
+        "items": [
+          {
+            "id": "2842",
+            "name": "银锭",
+            "qty": 5,
+            "source": "https://wuxianwow.com/item/2842"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先取得破碎的项链并交到铁炉堡，接下这一步再把银锭交给塔瓦斯德·基瑟尔。",
+        "source": "https://wuxianwow.com/quest/2199"
+      },
+      {
+        "questId": "3375",
+        "group": "奥达曼",
+        "items": [
+          {
+            "id": "3827",
+            "name": "法力药水",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/3827"
+          },
+          {
+            "id": "3857",
+            "name": "煤块",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/3857"
+          },
+          {
+            "id": "1708",
+            "name": "蜂蜜饮料",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/1708"
+          }
+        ],
+        "mode": "turnin",
+        "note": "这是补领占卜之瓶的材料。做到《寻找宝石》之后、确实缺瓶时再买，回铁炉堡找塔瓦斯德·基瑟尔。",
+        "source": "https://wuxianwow.com/quest/3375"
+      },
+      {
+        "questId": "50",
+        "group": "西部荒野",
+        "items": [
+          {
+            "id": "6037",
+            "name": "真银锭",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/6037"
+          }
+        ],
+        "mode": "turnin",
+        "note": "联盟《琥珀酒》后续。先完成上一段同名任务，到西部荒野找葛瑞姆·雷酒交真银锭。",
+        "source": "https://wuxianwow.com/quest/50"
+      },
+      {
+        "questId": "1948",
+        "group": "职业任务",
+        "items": [
+          {
+            "id": "1529",
+            "name": "翡翠",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/1529"
+          }
+        ],
+        "mode": "partial",
+        "note": "法师专属。翡翠可以买，还需按塔贝萨交给你的说明取得一颗电能草莓，回尘泥沼泽交。",
+        "source": "https://wuxianwow.com/quest/1948"
+      },
+      {
+        "questId": "1712",
+        "group": "职业任务",
+        "items": [
+          {
+            "id": "3357",
+            "name": "活根草",
+            "qty": 8,
+            "source": "https://wuxianwow.com/item/3357"
+          },
+          {
+            "id": "4480",
+            "qty": 8,
+            "name": "雷霆咒符",
+            "source": "https://wuxianwow.com/item/4480"
+          },
+          {
+            "id": "4479",
+            "qty": 8,
+            "name": "燃烧咒符",
+            "source": "https://wuxianwow.com/item/4479"
+          },
+          {
+            "id": "4481",
+            "qty": 8,
+            "name": "海浪咒符",
+            "source": "https://wuxianwow.com/item/4481"
+          }
+        ],
+        "mode": "partial",
+        "note": "战士专属，先完成《捕风者》。三种咒符各8枚，放入捕风者巴斯拉身旁的大锅合成流放精华。30颗血顶巨魔的獠牙要自己打。",
+        "source": "https://wuxianwow.com/quest/1712"
+      },
+      {
+        "questId": "95184",
+        "group": "河林",
+        "items": [
+          {
+            "id": "7964",
+            "name": "坚固的磨刀石",
+            "qty": 8,
+            "source": "https://wuxianwow.com/item/7964"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先完成《填满并立起》，把成品磨刀石交到法霍德训练场。",
+        "source": "https://wuxianwow.com/quest/95184"
+      },
+      {
+        "questId": "95613",
+        "group": "河林",
+        "items": [
+          {
+            "id": "17028",
+            "name": "圣洁蜡烛",
+            "qty": 5,
+            "source": "https://wuxianwow.com/item/17028"
+          }
+        ],
+        "mode": "turnin",
+        "note": "做完《钟楼里的蝙蝠》后，在法霍德要塞找罗兰修女。圣洁蜡烛也可在施法材料商处购买。",
+        "source": "https://wuxianwow.com/quest/95613"
+      },
+      {
+        "questId": "95982",
+        "group": "河林",
+        "items": [
+          {
+            "id": "274971",
+            "name": "咸水海鲜炖肉",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/274971"
+          }
+        ],
+        "mode": "turnin",
+        "note": "爆破引线港找贾斯珀·轮拨，交10份烹饪成品。",
+        "source": "https://wuxianwow.com/quest/95982"
+      },
+      {
+        "questId": "627",
+        "group": "荆棘谷",
+        "items": [
+          {
+            "id": "4278",
+            "name": "次级血石矿",
+            "qty": 4,
+            "source": "https://wuxianwow.com/item/4278"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先到藏宝海湾交《克拉兹克的烹调锅》。带4块次级血石矿可省去阿拉希高地采矿一趟。",
+        "source": "https://wuxianwow.com/quest/627"
+      }
+    ],
+    "steps": [
+      {
+        "kind": "route",
+        "id": "riverglades",
+        "note": "从赤脊山到南哨，再到法霍德要塞。打算进本的团友先在要塞和西部前线接任务。",
+        "questIds": [
+          "95147",
+          "95148",
+          "94886"
+        ],
+        "leg": "河林出发"
+      },
+      {
+        "kind": "dungeon",
+        "id": "kroldok_stronghold",
+        "note": "河林这趟推荐 40–44 级出发。",
+        "pickup": "40 级起在法霍德找布兰特接《莫格之眼》。做完《提头来见》的队友可在里夫坦中士处接《暮光遗物》（最低 38 级）。",
+        "inside": "去河林的食人魔要塞。带着《暮光遗物》的队友沿路收手镯，击败头目后确认拿到莫格之眼。",
+        "handIn": "先到西部前线交手镯，再回法霍德交莫格之眼。拾到克罗多克铸件也带回要塞，接下来的材料可等回城再补。",
+        "questIds": [
+          "94982",
+          "94983",
+          "94980",
+          "94981"
+        ],
+        "source": "https://wow.blizzard.cn/news/24301455/index.html",
+        "leg": "河林出发"
+      },
+      {
+        "kind": "route",
+        "id": "badlands",
+        "note": "在铁炉堡附近集合的队伍走这条。先去探险者大厅，再从洛克莫丹南下接《安全检查》，沿遗迹外围清任务。",
+        "questIds": [
+          "97617",
+          "1360",
+          "2398"
+        ],
+        "leg": "铁炉堡出发"
+      },
+      {
+        "kind": "dungeon",
+        "id": "uldaman",
+        "note": "41 级后可安排遗迹一趟。只打外围的队伍先约好下次再走深处。",
+        "pickup": "铁炉堡探险者大厅接《失而复得》（33 级）和《失踪的矮人》（35 级）；在荒芜之地把一路接到的外围委托一起做。",
+        "inside": "把门外挖掘区和副本里的目标分开。找到巴尔洛戈后接《密室》；打到深处的队友，40 级起记得读白金圆盘并接返城那一步。",
+        "handIn": "随队回铁炉堡，把《密室》和圆盘报告一起交给探险者大厅的联系人；捡到破碎的项链再找塔瓦斯德。回荒芜之地补外围或转下一阶段。",
+        "questIds": [
+          "1360",
+          "2398",
+          "2240",
+          "2278",
+          "2279"
+        ],
+        "source": "https://wuxianwow.com/quest/2398",
+        "leg": "铁炉堡出发"
+      }
+    ]
+  },
+  {
+    "id": "level-45-49",
+    "name": "加基森接副本，48 级也可走灼热峡谷",
+    "min": 45,
+    "max": 49,
+    "summary": "在卡利姆多就近约祖尔法拉克、玛拉顿或奥卡兹监狱。在东部王国的团友，48 级从荒芜之地西侧进灼热峡谷。",
+    "auctionPrep": [
+      {
+        "questId": "1707",
+        "group": "塔纳利斯",
+        "items": [
+          {
+            "id": "8483",
+            "name": "废土水袋",
+            "qty": 5,
+            "source": "https://wuxianwow.com/item/8483"
+          }
+        ],
+        "mode": "turnin",
+        "note": "加基森找操作员鲁格伦克。首次交5只，之后同名重复任务每次另收5只。",
+        "source": "https://wuxianwow.com/quest/1707"
+      },
+      {
+        "questId": "2880",
+        "group": "辛特兰",
+        "items": [
+          {
+            "id": "9259",
+            "name": "巨魔部族项链",
+            "qty": 5,
+            "source": "https://wuxianwow.com/item/9259"
+          }
+        ],
+        "mode": "turnin",
+        "note": "鹰巢山找弗拉加尔。首次交5条，之后同名重复任务每次另收5条。",
+        "source": "https://wuxianwow.com/quest/2880"
+      },
+      {
+        "questId": "4449",
+        "group": "灼热峡谷",
+        "items": [
+          {
+            "id": "4306",
+            "name": "丝绸",
+            "qty": 15,
+            "source": "https://wuxianwow.com/item/4306"
+          }
+        ],
+        "mode": "partial",
+        "note": "丝绸可以买。接任务后还要击杀8个黑铁地质学家，再回木制厕所交。",
+        "source": "https://wuxianwow.com/quest/4449"
+      },
+      {
+        "questId": "3842",
+        "group": "菲拉斯",
+        "items": [
+          {
+            "id": "3825",
+            "name": "次级坚韧药剂",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/3825"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先做完精龙蛋任务《领养孤儿》，带药到千针石林闪光平原找奎恩丁。",
+        "source": "https://wuxianwow.com/quest/3842"
+      },
+      {
+        "questId": "3791",
+        "group": "菲拉斯",
+        "items": [
+          {
+            "id": "11040",
+            "name": "晨光麦",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/11040"
+          }
+        ],
+        "mode": "turnin",
+        "note": "47级起，做完《奎恩提斯的请求》，在羽月要塞找奎恩提斯交10株。后续另有每次5株的重复任务。",
+        "source": "https://wuxianwow.com/quest/3791"
+      },
+      {
+        "questId": "3792",
+        "group": "菲拉斯",
+        "items": [
+          {
+            "id": "11040",
+            "name": "晨光麦",
+            "qty": 5,
+            "source": "https://wuxianwow.com/item/11040"
+          }
+        ],
+        "mode": "turnin",
+        "note": "仅供要继续交晨光麦的人。先完成羽月要塞的《晨光麦的秘密》，以后每次另交5株。",
+        "source": "https://wuxianwow.com/quest/3792"
+      },
+      {
+        "questId": "3381",
+        "group": "艾萨拉",
+        "items": [
+          {
+            "id": "10450",
+            "name": "完好无损的角鹰兽羽毛",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/10450"
+          }
+        ],
+        "mode": "turnin",
+        "note": "把羽毛交给艾萨拉的萨纳斯。认准名称中的“完好无损”，普通羽毛不能代替。",
+        "source": "https://wuxianwow.com/quest/3381"
+      },
+      {
+        "questId": "89228",
+        "group": "艾萨拉",
+        "items": [
+          {
+            "id": "13755",
+            "name": "新鲜的冬鱿鱼",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/13755"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先做塔伦迪斯营地联盟版《荒野之家》。任务说明允许向其他玩家买渔获，交生的冬鱿鱼给伯杜恩·崖酿。",
+        "source": "https://wuxianwow.com/quest/89228"
+      },
+      {
+        "questId": "6610",
+        "group": "专业任务",
+        "items": [
+          {
+            "id": "12207",
+            "name": "巨蛋",
+            "qty": 12,
+            "source": "https://wuxianwow.com/item/12207"
+          },
+          {
+            "id": "7974",
+            "name": "美味的蚌肉",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/7974"
+          },
+          {
+            "id": "8932",
+            "name": "奥特兰克冷酪",
+            "qty": 20,
+            "source": "https://wuxianwow.com/item/8932"
+          }
+        ],
+        "mode": "turnin",
+        "note": "35级、烹饪225，加基森旅馆找迪尔格·奎克里弗。奶酪也可找奶酪商购买。",
+        "source": "https://wuxianwow.com/quest/6610"
+      },
+      {
+        "questId": "2761",
+        "group": "专业任务",
+        "items": [
+          {
+            "id": "3575",
+            "name": "铁锭",
+            "qty": 40,
+            "source": "https://wuxianwow.com/item/3575"
+          },
+          {
+            "id": "3860",
+            "name": "秘银锭",
+            "qty": 40,
+            "source": "https://wuxianwow.com/item/3860"
+          }
+        ],
+        "mode": "turnin",
+        "note": "40级、锻造210，先做《秘银会》。这一步在荆棘谷找铁匠加尔文交，可与另外两份材料一同准备。",
+        "source": "https://wuxianwow.com/quest/2761"
+      },
+      {
+        "questId": "2762",
+        "group": "专业任务",
+        "items": [
+          {
+            "id": "3860",
+            "name": "秘银锭",
+            "qty": 40,
+            "source": "https://wuxianwow.com/item/3860"
+          },
+          {
+            "id": "6037",
+            "name": "真银锭",
+            "qty": 5,
+            "source": "https://wuxianwow.com/item/6037"
+          }
+        ],
+        "mode": "turnin",
+        "note": "40级、锻造210，先做《秘银会》。这一步在荆棘谷找铁匠加尔文交，可与另外两份材料一同准备。",
+        "source": "https://wuxianwow.com/quest/2762"
+      },
+      {
+        "questId": "2763",
+        "group": "专业任务",
+        "items": [
+          {
+            "id": "3860",
+            "name": "秘银锭",
+            "qty": 40,
+            "source": "https://wuxianwow.com/item/3860"
+          },
+          {
+            "id": "3864",
+            "name": "黄水晶",
+            "qty": 4,
+            "source": "https://wuxianwow.com/item/3864"
+          }
+        ],
+        "mode": "turnin",
+        "note": "40级、锻造210，先做《秘银会》。这一步在荆棘谷找铁匠加尔文交，可与另外两份材料一同准备。",
+        "source": "https://wuxianwow.com/quest/2763"
+      },
+      {
+        "questId": "2771",
+        "group": "专业任务",
+        "items": [
+          {
+            "id": "7931",
+            "name": "秘银罩帽",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/7931"
+          },
+          {
+            "id": "7928",
+            "name": "精制秘银护肩",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/7928"
+          }
+        ],
+        "mode": "turnin",
+        "note": "40级、锻造210。做到加基森的特伦顿·轻锤时再买，护甲留在背包里交。",
+        "source": "https://wuxianwow.com/quest/2771"
+      },
+      {
+        "questId": "2772",
+        "group": "专业任务",
+        "items": [
+          {
+            "id": "7933",
+            "name": "秘银重靴",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/7933"
+          },
+          {
+            "id": "7926",
+            "name": "精制秘银短裤",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/7926"
+          }
+        ],
+        "mode": "turnin",
+        "note": "40级、锻造210。做到加基森的特伦顿·轻锤时再买，护甲留在背包里交。",
+        "source": "https://wuxianwow.com/quest/2772"
+      },
+      {
+        "questId": "2773",
+        "group": "专业任务",
+        "items": [
+          {
+            "id": "7930",
+            "name": "重型秘银胸甲",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/7930"
+          },
+          {
+            "id": "7927",
+            "name": "精制秘银手套",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/7927"
+          }
+        ],
+        "mode": "turnin",
+        "note": "40级、锻造210。做到加基森的特伦顿·轻锤时再买，护甲留在背包里交。",
+        "source": "https://wuxianwow.com/quest/2773"
+      },
+      {
+        "questId": "2847",
+        "group": "专业任务",
+        "items": [
+          {
+            "id": "4304",
+            "name": "厚皮",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/4304"
+          }
+        ],
+        "mode": "turnin",
+        "note": "30级、制皮225。在菲拉斯羽月要塞交给普拉特·马克格鲁比，开启蛮皮系列。",
+        "source": "https://wuxianwow.com/quest/2847"
+      },
+      {
+        "questId": "2848",
+        "group": "专业任务",
+        "items": [
+          {
+            "id": "8173",
+            "name": "厚重护甲片",
+            "qty": 6,
+            "source": "https://wuxianwow.com/item/8173"
+          },
+          {
+            "id": "8153",
+            "name": "野藤",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/8153"
+          }
+        ],
+        "mode": "turnin",
+        "note": "30级、制皮225。先接通羽月要塞的蛮皮系列，确认普拉特·马克格鲁比已开放这一步后再买。",
+        "source": "https://wuxianwow.com/quest/2848"
+      },
+      {
+        "questId": "2849",
+        "group": "专业任务",
+        "items": [
+          {
+            "id": "8189",
+            "name": "龟壳胸甲",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8189"
+          },
+          {
+            "id": "8187",
+            "name": "龟壳手套",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8187"
+          },
+          {
+            "id": "8153",
+            "name": "野藤",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/8153"
+          }
+        ],
+        "mode": "turnin",
+        "note": "30级、制皮225。先接通羽月要塞的蛮皮系列，确认普拉特·马克格鲁比已开放这一步后再买。",
+        "source": "https://wuxianwow.com/quest/2849"
+      },
+      {
+        "questId": "2850",
+        "group": "专业任务",
+        "items": [
+          {
+            "id": "8175",
+            "name": "夜色外套",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8175"
+          },
+          {
+            "id": "8176",
+            "name": "夜色头带",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8176"
+          },
+          {
+            "id": "8153",
+            "name": "野藤",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/8153"
+          }
+        ],
+        "mode": "turnin",
+        "note": "30级、制皮225。先接通羽月要塞的蛮皮系列，确认普拉特·马克格鲁比已开放这一步后再买。",
+        "source": "https://wuxianwow.com/quest/2850"
+      },
+      {
+        "questId": "2851",
+        "group": "专业任务",
+        "items": [
+          {
+            "id": "8193",
+            "name": "夜色短裤",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8193"
+          },
+          {
+            "id": "8197",
+            "name": "夜色长靴",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8197"
+          },
+          {
+            "id": "8153",
+            "name": "野藤",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8153"
+          }
+        ],
+        "mode": "turnin",
+        "note": "30级、制皮225。先接通羽月要塞的蛮皮系列，确认普拉特·马克格鲁比已开放这一步后再买。",
+        "source": "https://wuxianwow.com/quest/2851"
+      },
+      {
+        "questId": "2852",
+        "group": "专业任务",
+        "items": [
+          {
+            "id": "8191",
+            "name": "龟壳头盔",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8191"
+          },
+          {
+            "id": "8198",
+            "name": "龟壳护腕",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8198"
+          },
+          {
+            "id": "8153",
+            "name": "野藤",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8153"
+          }
+        ],
+        "mode": "turnin",
+        "note": "30级、制皮225。先接通羽月要塞的蛮皮系列，确认普拉特·马克格鲁比已开放这一步后再买。",
+        "source": "https://wuxianwow.com/quest/2852"
+      },
+      {
+        "questId": "3639",
+        "group": "专业任务",
+        "items": [
+          {
+            "id": "4394",
+            "name": "重磅铁制炸弹",
+            "qty": 20,
+            "source": "https://wuxianwow.com/item/4394"
+          },
+          {
+            "id": "10507",
+            "name": "实心炸弹",
+            "qty": 20,
+            "source": "https://wuxianwow.com/item/10507"
+          },
+          {
+            "id": "4384",
+            "name": "自爆绵羊",
+            "qty": 5,
+            "source": "https://wuxianwow.com/item/4384"
+          }
+        ],
+        "mode": "turnin",
+        "note": "30级、工程学200，地精工程分支。先在加基森签《保密协议》，再向尼克斯交工程成品。",
+        "source": "https://wuxianwow.com/quest/3639"
+      },
+      {
+        "questId": "5141",
+        "group": "专业任务",
+        "items": [
+          {
+            "id": "8203",
+            "name": "硬化蝎壳胸甲",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8203"
+          },
+          {
+            "id": "8204",
+            "name": "硬化蝎壳手套",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8204"
+          },
+          {
+            "id": "8165",
+            "name": "龙鳞",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/8165"
+          }
+        ],
+        "mode": "turnin",
+        "note": "40级、制皮225。龙鳞、部族、元素三个专精只选一个。选定后去艾萨拉找彼得·加林。",
+        "source": "https://wuxianwow.com/quest/5141"
+      },
+      {
+        "questId": "5143",
+        "group": "专业任务",
+        "items": [
+          {
+            "id": "8211",
+            "name": "蛮皮外衣",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/8211"
+          },
+          {
+            "id": "8214",
+            "name": "蛮皮头盔",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/8214"
+          }
+        ],
+        "mode": "turnin",
+        "note": "40级、制皮225。龙鳞、部族、元素三个专精只选一个。选定后先交《蛮皮护甲大师》，去菲拉斯找凯雷希亚·猎月。",
+        "source": "https://wuxianwow.com/quest/5143"
+      },
+      {
+        "questId": "5144",
+        "group": "专业任务",
+        "items": [
+          {
+            "id": "7077",
+            "name": "火焰之心",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/7077"
+          },
+          {
+            "id": "7079",
+            "name": "纯水之球",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/7079"
+          },
+          {
+            "id": "7075",
+            "name": "大地之核",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/7075"
+          },
+          {
+            "id": "7081",
+            "name": "风之气息",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/7081"
+          }
+        ],
+        "mode": "turnin",
+        "note": "40级、制皮225。龙鳞、部族、元素三个专精只选一个。选定后去灼热峡谷找萨拉·坦尼。",
+        "source": "https://wuxianwow.com/quest/5144"
+      }
+    ],
+    "steps": [
+      {
+        "kind": "route",
+        "id": "tanaris",
+        "note": "先清加基森东侧，到热砂港交海盗任务；回城补给时，把祖尔法拉克的委托一起接上。",
+        "questIds": [
+          "1690",
+          "1707",
+          "8365"
+        ],
+        "leg": "加基森集合"
+      },
+      {
+        "kind": "dungeon",
+        "id": "zul_farrak",
+        "note": "45 级起从加基森往西北走，镇里的三项委托都已到可接等级。",
+        "pickup": "40 级即可在加基森接《探水棒》《圣甲虫的壳》《巨魔调和剂》。打加兹瑞拉的队伍，出发前补闪光平原的任务，并确认有人带祖尔法拉克之槌。",
+        "inside": "进本一路留意调和剂和甲虫壳；打完水占师记得拾探水棒。计划召唤加兹瑞拉的队伍再走水池。",
+        "handIn": "前三项回加基森一次交清，加兹瑞拉的鳞片留到下一次过闪光平原时还。接着清热砂港或往南去安戈洛。",
+        "questIds": [
+          "2768",
+          "2865",
+          "3042",
+          "2770"
+        ],
+        "source": "https://wuxianwow.com/quest/2768",
+        "leg": "加基森集合"
+      },
+      {
+        "kind": "dungeon",
+        "id": "maraudon",
+        "note": "备选。人在辛德拉或凄凉之地时，46 级后打玛拉顿能省下往返塔纳利斯的路。",
+        "pickup": "尼耶尔前哨站接《维利塔恩的污染》（41 级）、《大地的污染》（45 级）；想做节杖，再去门外找凯雯德拉接《玛拉顿的传说》（41 级）。",
+        "inside": "走橙门时先装水、处理藤蔓。节杖的两个部件分在两侧；直奔公主的队伍只排公主任务。",
+        "handIn": "两侧部件齐了先在副本内交给塞雷布拉斯，再做节杖仪式。公主与藤蔓的任务回前哨站分头交，之后可顺路去菲拉斯。",
+        "questIds": [
+          "7041",
+          "7065",
+          "7044",
+          "7046"
+        ],
+        "source": "https://wuxianwow.com/quest/7044",
+        "leg": "凄凉之地集合"
+      },
+      {
+        "kind": "route",
+        "id": "dustwallow-marsh",
+        "note": "48 级后再排监狱。路过暴风城时先找军情七处的肖尔接《塞拉摩的内线》，到了塞拉摩再见萨利。",
+        "questIds": [
+          "95194",
+          "95196",
+          "95198"
+        ],
+        "source": "https://www.wowdb.cn/forever/quest-95194.html",
+        "leg": "塞拉摩集合"
+      },
+      {
+        "kind": "dungeon",
+        "id": "alcaz_prison",
+        "note": "48–53 级的联盟队可接在塞拉摩线索后面，也可留到 50 级再来。",
+        "pickup": "从《塞拉摩的内线》往下做《当心背后！》《国王归来？》。完结后找萨利接《秘密监狱》和《一趟湿活》，两项最低均为 48 级。",
+        "inside": "从塞拉摩去尘泥沼泽东北的奥卡兹岛。沿路清斯塔莎兹士兵和女巫；进尾王房间读带香味的纸条，接返回任务再离开。",
+        "handIn": "回塞拉摩交《沉重的噩耗》和《一趟湿活》。有其他队友还在等时先清码头的野外任务，再回塔纳利斯或前往安戈洛。",
+        "questIds": [
+          "95262",
+          "96381",
+          "95263"
+        ],
+        "source": "https://wow.blizzard.cn/news/24301455/index.html",
+        "leg": "塞拉摩集合"
+      },
+      {
+        "kind": "route",
+        "id": "searing-gorge",
+        "leg": "东部王国 · 48–49 级",
+        "note": "先到西北的瑟银哨塔开飞行点，在公告板接寻物和清剿委托，再找汉瑟尔·重拳接蜘蛛、傀儡和熏火龙。沿盆地清一圈，回哨塔一起交。",
+        "questIds": ["7729", "7728", "7724", "7723", "7727"],
+        "source": "https://www.wowdb.cn/forever/quest-7728.html"
+      }
+    ]
+  },
+  {
+    "id": "level-50-54",
+    "name": "安戈洛与黑石山，按大陆凑任务",
+    "min": 50,
+    "max": 54,
+    "summary": "卡利姆多从安戈洛转费伍德。东部队可去悲伤沼泽打神庙，也可在灼热峡谷收尾，到燃烧平原接好任务，52 级左右进黑石深渊。",
+    "auctionPrep": [
+      {
+        "questId": "4284",
+        "items": [
+          {
+            "id": "11186",
+            "name": "红色能量水晶",
+            "qty": 7,
+            "source": "https://wuxianwow.com/item/11186"
+          },
+          {
+            "id": "11188",
+            "name": "黄色能量水晶",
+            "qty": 7,
+            "source": "https://wuxianwow.com/item/11188"
+          },
+          {
+            "id": "11185",
+            "name": "绿色能量水晶",
+            "qty": 7,
+            "source": "https://wuxianwow.com/item/11185"
+          },
+          {
+            "id": "11184",
+            "name": "蓝色能量水晶",
+            "qty": 7,
+            "source": "https://wuxianwow.com/item/11184"
+          }
+        ],
+        "mode": "turnin",
+        "note": "到马绍尔营地洞里的科琳处交四色水晶。沿路也能捡，出发前可只买缺的颜色。",
+        "source": "https://wuxianwow.com/quest/4284",
+        "group": "安戈洛环形山"
+      },
+      {
+        "questId": "4244",
+        "items": [
+          {
+            "id": "10561",
+            "name": "秘银外壳",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/10561"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先接找回 A-Me 01，并在猩猩洞找到它；维修这一步交秘银外壳，之后才开始护送。",
+        "source": "https://wuxianwow.com/quest/4244",
+        "group": "安戈洛环形山"
+      },
+      {
+        "questId": "4496",
+        "items": [
+          {
+            "id": "11018",
+            "name": "安戈洛的泥土",
+            "qty": 5,
+            "source": "https://wuxianwow.com/item/11018"
+          }
+        ],
+        "mode": "partial",
+        "note": "接到塔纳利斯炼金师匹斯特苏格的委托后，还要去安戈洛虫巢取得格里什信息素。",
+        "source": "https://wuxianwow.com/quest/4496",
+        "group": "安戈洛环形山"
+      },
+      {
+        "questId": "3764",
+        "items": [
+          {
+            "id": "11018",
+            "name": "安戈洛的泥土",
+            "qty": 20,
+            "source": "https://wuxianwow.com/item/11018"
+          }
+        ],
+        "mode": "turnin",
+        "note": "接到大德鲁伊范达尔·鹿盔的任务后，把泥土交给塞纳里奥区的耶纳尔。",
+        "source": "https://wuxianwow.com/quest/3764",
+        "group": "达纳苏斯"
+      },
+      {
+        "questId": "3785",
+        "items": [
+          {
+            "id": "11040",
+            "name": "晨光麦",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/11040"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先做完泥土任务并把种子券送给玛斯雷·驭熊者，再交成品晨光麦。",
+        "source": "https://wuxianwow.com/quest/3785",
+        "group": "达纳苏斯"
+      },
+      {
+        "questId": "3803",
+        "items": [
+          {
+            "id": "11040",
+            "name": "晨光麦",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/11040"
+          }
+        ],
+        "mode": "turnin",
+        "note": "做过「晨光麦研究」后才开放的重复交付。每次 10 个，仅在打算再次兑换时购买。",
+        "source": "https://wuxianwow.com/quest/3803",
+        "group": "达纳苏斯"
+      },
+      {
+        "questId": "2581",
+        "items": [
+          {
+            "id": "8391",
+            "name": "弯牙土狼的颚骨",
+            "qty": 3,
+            "source": "https://wuxianwow.com/item/8391"
+          },
+          {
+            "id": "8392",
+            "name": "诅咒之地的野猪肺",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8392"
+          },
+          {
+            "id": "8393",
+            "name": "厚甲蝎螯",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/8393"
+          }
+        ],
+        "mode": "turnin",
+        "note": "五种收集任务可分别选做。带这一份材料去入口附近找血法师德拉吉亚。",
+        "source": "https://wuxianwow.com/quest/2581",
+        "group": "诅咒之地 · 血法师"
+      },
+      {
+        "questId": "2583",
+        "items": [
+          {
+            "id": "8392",
+            "name": "诅咒之地的野猪肺",
+            "qty": 3,
+            "source": "https://wuxianwow.com/item/8392"
+          },
+          {
+            "id": "8393",
+            "name": "厚甲蝎螯",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8393"
+          },
+          {
+            "id": "8394",
+            "name": "石化蜥蜴的大脑",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/8394"
+          }
+        ],
+        "mode": "turnin",
+        "note": "五种收集任务可分别选做。带这一份材料去入口附近找血法师德拉吉亚。",
+        "source": "https://wuxianwow.com/quest/2583",
+        "group": "诅咒之地 · 血法师"
+      },
+      {
+        "questId": "2585",
+        "items": [
+          {
+            "id": "8393",
+            "name": "厚甲蝎螯",
+            "qty": 3,
+            "source": "https://wuxianwow.com/item/8393"
+          },
+          {
+            "id": "8396",
+            "name": "秃鹫的砂囊",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8396"
+          },
+          {
+            "id": "8392",
+            "name": "诅咒之地的野猪肺",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/8392"
+          }
+        ],
+        "mode": "turnin",
+        "note": "五种收集任务可分别选做。带这一份材料去入口附近找血法师德拉吉亚。",
+        "source": "https://wuxianwow.com/quest/2585",
+        "group": "诅咒之地 · 血法师"
+      },
+      {
+        "questId": "2601",
+        "items": [
+          {
+            "id": "8394",
+            "name": "石化蜥蜴的大脑",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/8394"
+          },
+          {
+            "id": "8396",
+            "name": "秃鹫的砂囊",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8396"
+          }
+        ],
+        "mode": "turnin",
+        "note": "五种收集任务可分别选做。带这一份材料去入口附近找血法师莱诺雷。",
+        "source": "https://wuxianwow.com/quest/2601",
+        "group": "诅咒之地 · 血法师"
+      },
+      {
+        "questId": "2603",
+        "items": [
+          {
+            "id": "8396",
+            "name": "秃鹫的砂囊",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/8396"
+          },
+          {
+            "id": "8391",
+            "name": "弯牙土狼的颚骨",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8391"
+          }
+        ],
+        "mode": "turnin",
+        "note": "五种收集任务可分别选做。带这一份材料去入口附近找血法师莱诺雷。",
+        "source": "https://wuxianwow.com/quest/2603",
+        "group": "诅咒之地 · 血法师"
+      },
+      {
+        "questId": "2582",
+        "items": [
+          {
+            "id": "8391",
+            "name": "弯牙土狼的颚骨",
+            "qty": 3,
+            "source": "https://wuxianwow.com/item/8391"
+          },
+          {
+            "id": "8392",
+            "name": "诅咒之地的野猪肺",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8392"
+          },
+          {
+            "id": "8393",
+            "name": "厚甲蝎螯",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/8393"
+          }
+        ],
+        "mode": "turnin",
+        "note": "做过「弯牙土狼的颚骨」后，每重复兑换一次再备一份。第一次去只需准备前一步。",
+        "source": "https://wuxianwow.com/quest/2582",
+        "group": "诅咒之地 · 重复兑换"
+      },
+      {
+        "questId": "2584",
+        "items": [
+          {
+            "id": "8392",
+            "name": "诅咒之地的野猪肺",
+            "qty": 3,
+            "source": "https://wuxianwow.com/item/8392"
+          },
+          {
+            "id": "8393",
+            "name": "厚甲蝎螯",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8393"
+          },
+          {
+            "id": "8394",
+            "name": "石化蜥蜴的大脑",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/8394"
+          }
+        ],
+        "mode": "turnin",
+        "note": "做过「野猪的活力」后，每重复兑换一次再备一份。第一次去只需准备前一步。",
+        "source": "https://wuxianwow.com/quest/2584",
+        "group": "诅咒之地 · 重复兑换"
+      },
+      {
+        "questId": "2586",
+        "items": [
+          {
+            "id": "8393",
+            "name": "厚甲蝎螯",
+            "qty": 3,
+            "source": "https://wuxianwow.com/item/8393"
+          },
+          {
+            "id": "8396",
+            "name": "秃鹫的砂囊",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8396"
+          },
+          {
+            "id": "8392",
+            "name": "诅咒之地的野猪肺",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/8392"
+          }
+        ],
+        "mode": "turnin",
+        "note": "做过「决定性的打击」后，每重复兑换一次再备一份。第一次去只需准备前一步。",
+        "source": "https://wuxianwow.com/quest/2586",
+        "group": "诅咒之地 · 重复兑换"
+      },
+      {
+        "questId": "2602",
+        "items": [
+          {
+            "id": "8394",
+            "name": "石化蜥蜴的大脑",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/8394"
+          },
+          {
+            "id": "8396",
+            "name": "秃鹫的砂囊",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8396"
+          }
+        ],
+        "mode": "turnin",
+        "note": "做过「石化蜥蜴的大脑」后，每重复兑换一次再备一份。第一次去只需准备前一步。",
+        "source": "https://wuxianwow.com/quest/2602",
+        "group": "诅咒之地 · 重复兑换"
+      },
+      {
+        "questId": "2604",
+        "items": [
+          {
+            "id": "8396",
+            "name": "秃鹫的砂囊",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/8396"
+          },
+          {
+            "id": "8391",
+            "name": "弯牙土狼的颚骨",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/8391"
+          }
+        ],
+        "mode": "turnin",
+        "note": "做过「秃鹫的活力」后，每重复兑换一次再备一份。第一次去只需准备前一步。",
+        "source": "https://wuxianwow.com/quest/2604",
+        "group": "诅咒之地 · 重复兑换"
+      },
+      {
+        "questId": "3501",
+        "items": [
+          {
+            "id": "10593",
+            "name": "不完美的德莱尼水晶碎片",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/10593"
+          }
+        ],
+        "mode": "turnin",
+        "note": "在诅咒之地中部交给收藏家库米沙；路上自己打到的碎片也可留着。",
+        "source": "https://wuxianwow.com/quest/3501",
+        "group": "诅咒之地 · 库米沙"
+      },
+      {
+        "questId": "3502",
+        "items": [
+          {
+            "id": "10593",
+            "name": "不完美的德莱尼水晶碎片",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/10593"
+          }
+        ],
+        "mode": "turnin",
+        "note": "做过「多多益善」后可重复交付，每次一块不完美的碎片。",
+        "source": "https://wuxianwow.com/quest/3502",
+        "group": "诅咒之地 · 库米沙"
+      },
+      {
+        "questId": "93685",
+        "items": [
+          {
+            "id": "8244",
+            "name": "无暇的德莱尼水晶球",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/8244"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先完成「寻获之人」，再带无暇的水晶球找库米沙。稀有兑换物，按本服售价决定。",
+        "source": "https://wuxianwow.com/quest/93685",
+        "group": "诅咒之地 · 库米沙"
+      },
+      {
+        "questId": "96379",
+        "items": [
+          {
+            "id": "274041",
+            "name": "文件盒",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/274041"
+          }
+        ],
+        "mode": "turnin",
+        "note": "做《可贵胜金》就能拿到文件盒。确认可接《国家机密》且背包里缺盒时再买，交给藏宝海湾的力克希·希基克斯。",
+        "source": "https://wuxianwow.com/quest/96379",
+        "group": "奥卡兹监狱"
+      },
+      {
+        "questId": "96377",
+        "items": [
+          {
+            "id": "274041",
+            "name": "文件盒",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/274041"
+          }
+        ],
+        "mode": "turnin",
+        "note": "暴风城和藏宝海湾二选一，只需一个文件盒。《可贵胜金》会给一个，确认可接任务且缺盒时再买。",
+        "source": "https://www.wowhead.com/forever/cn/quest=96377",
+        "group": "奥卡兹监狱"
+      },
+      {
+        "questId": "4381",
+        "items": [
+          {
+            "id": "11188",
+            "name": "黄色能量水晶",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/11188"
+          },
+          {
+            "id": "11185",
+            "name": "绿色能量水晶",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/11185"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先调查三座塔并完成「分析水晶塔」，再到北部水晶塔按所需效果兑换。数量为换一次所需。",
+        "source": "https://wuxianwow.com/quest/4381",
+        "group": "安戈洛 · 水晶塔兑换"
+      },
+      {
+        "questId": "4382",
+        "items": [
+          {
+            "id": "11185",
+            "name": "绿色能量水晶",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/11185"
+          },
+          {
+            "id": "11184",
+            "name": "蓝色能量水晶",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/11184"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先调查三座塔并完成「分析水晶塔」，再到东部水晶塔按所需效果兑换。数量为换一次所需。",
+        "source": "https://wuxianwow.com/quest/4382",
+        "group": "安戈洛 · 水晶塔兑换"
+      },
+      {
+        "questId": "4383",
+        "items": [
+          {
+            "id": "11186",
+            "name": "红色能量水晶",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/11186"
+          },
+          {
+            "id": "11185",
+            "name": "绿色能量水晶",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/11185"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先调查三座塔并完成「分析水晶塔」，再到西部水晶塔按所需效果兑换。数量为换一次所需。",
+        "source": "https://wuxianwow.com/quest/4383",
+        "group": "安戈洛 · 水晶塔兑换"
+      },
+      {
+        "questId": "4384",
+        "items": [
+          {
+            "id": "11186",
+            "name": "红色能量水晶",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/11186"
+          },
+          {
+            "id": "11184",
+            "name": "蓝色能量水晶",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/11184"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先调查三座塔并完成「分析水晶塔」，再到西部水晶塔按所需效果兑换。数量为换一次所需。",
+        "source": "https://wuxianwow.com/quest/4384",
+        "group": "安戈洛 · 水晶塔兑换"
+      },
+      {
+        "questId": "4385",
+        "items": [
+          {
+            "id": "11186",
+            "name": "红色能量水晶",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/11186"
+          },
+          {
+            "id": "11188",
+            "name": "黄色能量水晶",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/11188"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先调查三座塔并完成「分析水晶塔」，再到北部水晶塔按所需效果兑换。数量为换一次所需。",
+        "source": "https://wuxianwow.com/quest/4385",
+        "group": "安戈洛 · 水晶塔兑换"
+      },
+      {
+        "questId": "4386",
+        "items": [
+          {
+            "id": "11184",
+            "name": "蓝色能量水晶",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/11184"
+          },
+          {
+            "id": "11188",
+            "name": "黄色能量水晶",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/11188"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先调查三座塔并完成「分析水晶塔」，再到东部水晶塔按所需效果兑换。数量为换一次所需。",
+        "source": "https://wuxianwow.com/quest/4386",
+        "group": "安戈洛 · 水晶塔兑换"
+      },
+      {
+        "questId": "8256",
+        "items": [
+          {
+            "id": "7972",
+            "name": "亡灵腐液",
+            "qty": 1,
+            "source": "https://foreverdb.net/item/7972-ichor-of-undeath"
+          }
+        ],
+        "mode": "turnin",
+        "note": "牧师完成「苔蹄快步者」后，去艾萨拉把亡灵腐液交给奥汀克，再接沉没的神庙后续。",
+        "source": "https://wuxianwow.com/quest/8256",
+        "group": "职业任务 · 牧师"
+      },
+      {
+        "questId": "8419",
+        "items": [
+          {
+            "id": "14256",
+            "name": "恶魔布",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/14256"
+          }
+        ],
+        "mode": "turnin",
+        "note": "由暴风城训练师接取，到费伍德森林找伊普斯交布。与直接找伊普斯的入口共用一份采购。",
+        "source": "https://wuxianwow.com/quest/8419",
+        "group": "职业任务 · 术士"
+      },
+      {
+        "questId": "8420",
+        "items": [
+          {
+            "id": "14256",
+            "name": "恶魔布",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/14256"
+          }
+        ],
+        "mode": "turnin",
+        "note": "直接找费伍德森林的伊普斯接交。若已经通过「小鬼的要求」交过布，无需为另一入口再买。",
+        "source": "https://wuxianwow.com/quest/8420",
+        "group": "职业任务 · 术士"
+      },
+      {
+        "questId": "4083",
+        "items": [
+          {
+            "id": "7910",
+            "name": "星光红宝石",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/7910"
+          },
+          {
+            "id": "3577",
+            "name": "金锭",
+            "qty": 20,
+            "source": "https://wuxianwow.com/item/3577"
+          },
+          {
+            "id": "6037",
+            "name": "真银锭",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/6037"
+          }
+        ],
+        "mode": "turnin",
+        "note": "采矿 230。进七贤之墓先与格雷尔交谈，交材料到鬼魂之杯，之后向格雷尔学习熔炼黑铁。",
+        "source": "https://wuxianwow.com/quest/4083",
+        "group": "黑石深渊 · 采矿"
+      },
+      {
+        "questId": "4201",
+        "items": [
+          {
+            "id": "8846",
+            "name": "格罗姆之血",
+            "qty": 4,
+            "source": "https://wuxianwow.com/item/8846"
+          }
+        ],
+        "mode": "partial",
+        "note": "自备格罗姆之血，另需巨型银矿 10 个，并用娜玛拉之瓶到安戈洛温泉装水，交给黑铁酒吧的娜玛拉。",
+        "source": "https://wuxianwow.com/quest/4201",
+        "group": "黑石深渊"
+      },
+      {
+        "questId": "6031",
+        "items": [
+          {
+            "id": "14047",
+            "name": "符文布",
+            "qty": 30,
+            "source": "https://wuxianwow.com/item/14047"
+          }
+        ],
+        "mode": "turnin",
+        "note": "木喉要塞声望友善后，把布交给隧道里的梅罗什。",
+        "source": "https://wuxianwow.com/quest/6031",
+        "group": "费伍德 · 木喉要塞"
+      },
+      {
+        "questId": "6032",
+        "items": [
+          {
+            "id": "14342",
+            "name": "月布",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/14342"
+          }
+        ],
+        "mode": "turnin",
+        "note": "裁缝支线，木喉要塞友善后找梅罗什；先确认他已提供该任务再买月布。",
+        "source": "https://wuxianwow.com/quest/6032",
+        "group": "费伍德 · 木喉要塞"
+      },
+      {
+        "questId": "4107",
+        "items": [
+          {
+            "id": "11174",
+            "name": "次级虚空精华",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/11174"
+          }
+        ],
+        "mode": "turnin",
+        "note": "附魔师的药膏兑换。先完成净化费伍德的引导，并在阿拉珊蒂丝处开启分解换药膏，再按需要备料。",
+        "source": "https://wuxianwow.com/quest/4107",
+        "group": "费伍德 · 附魔"
+      },
+      {
+        "questId": "4463",
+        "items": [
+          {
+            "id": "11754",
+            "name": "黑钻石",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/11754"
+          },
+          {
+            "id": "11732",
+            "name": "沉思圣典",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/11732"
+          }
+        ],
+        "mode": "partial",
+        "note": "按要做的附魔选一本。另需被折磨者的血液×1、砂囊口香糖×1和 30 金币，交给烈焰峰的玛瑟迪斯。",
+        "source": "https://wuxianwow.com/quest/4463",
+        "group": "燃烧平原 · 圣典附魔"
+      },
+      {
+        "questId": "4481",
+        "items": [
+          {
+            "id": "11754",
+            "name": "黑钻石",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/11754"
+          },
+          {
+            "id": "11733",
+            "name": "体质圣典",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/11733"
+          }
+        ],
+        "mode": "partial",
+        "note": "按要做的附魔选一本。另需肺片鸡尾酒×1、夜龙之息×4和 30 金币，交给烈焰峰的玛瑟迪斯。",
+        "source": "https://wuxianwow.com/quest/4481",
+        "group": "燃烧平原 · 圣典附魔"
+      },
+      {
+        "questId": "4482",
+        "items": [
+          {
+            "id": "11754",
+            "name": "黑钻石",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/11754"
+          },
+          {
+            "id": "11734",
+            "name": "坚韧圣典",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/11734"
+          }
+        ],
+        "mode": "partial",
+        "note": "按要做的附魔选一本。另需防御水晶×4、卡加尔之眼×1和 30 金币，交给烈焰峰的玛瑟迪斯。",
+        "source": "https://wuxianwow.com/quest/4482",
+        "group": "燃烧平原 · 圣典附魔"
+      },
+      {
+        "questId": "4483",
+        "items": [
+          {
+            "id": "11754",
+            "name": "黑钻石",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/11754"
+          },
+          {
+            "id": "11736",
+            "name": "恢复圣典",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/11736"
+          }
+        ],
+        "mode": "partial",
+        "note": "按要做的附魔选一本。另需尖刺水晶×4、燃烧精华×1和 30 金币，交给烈焰峰的玛瑟迪斯。",
+        "source": "https://wuxianwow.com/quest/4483",
+        "group": "燃烧平原 · 圣典附魔"
+      },
+      {
+        "questId": "4484",
+        "items": [
+          {
+            "id": "11754",
+            "name": "黑钻石",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/11754"
+          },
+          {
+            "id": "11737",
+            "name": "贪婪圣典",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/11737"
+          }
+        ],
+        "mode": "partial",
+        "note": "按要做的附魔选一本。另需鞭根块茎×4、精神水晶×4和 30 金币，交给烈焰峰的玛瑟迪斯。",
+        "source": "https://wuxianwow.com/quest/4484",
+        "group": "燃烧平原 · 圣典附魔"
+      },
+      {
+        "questId": "7653",
+        "items": [
+          {
+            "id": "12359",
+            "name": "瑟银锭",
+            "qty": 20,
+            "source": "https://wuxianwow.com/item/12359"
+          }
+        ],
+        "mode": "turnin",
+        "note": "锻造专业先向德罗泰恩了解「君王板甲的设计图」。按想学的部位提交瑟银锭，每行只换一张图纸。",
+        "source": "https://wuxianwow.com/quest/7653",
+        "group": "加基森 · 锻造图纸"
+      },
+      {
+        "questId": "7654",
+        "items": [
+          {
+            "id": "12359",
+            "name": "瑟银锭",
+            "qty": 40,
+            "source": "https://wuxianwow.com/item/12359"
+          }
+        ],
+        "mode": "turnin",
+        "note": "锻造专业先向德罗泰恩了解「君王板甲的设计图」。按想学的部位提交瑟银锭，每行只换一张图纸。",
+        "source": "https://wuxianwow.com/quest/7654",
+        "group": "加基森 · 锻造图纸"
+      },
+      {
+        "questId": "7655",
+        "items": [
+          {
+            "id": "12359",
+            "name": "瑟银锭",
+            "qty": 20,
+            "source": "https://wuxianwow.com/item/12359"
+          }
+        ],
+        "mode": "turnin",
+        "note": "锻造专业先向德罗泰恩了解「君王板甲的设计图」。按想学的部位提交瑟银锭，每行只换一张图纸。",
+        "source": "https://wuxianwow.com/quest/7655",
+        "group": "加基森 · 锻造图纸"
+      },
+      {
+        "questId": "7656",
+        "items": [
+          {
+            "id": "12359",
+            "name": "瑟银锭",
+            "qty": 60,
+            "source": "https://wuxianwow.com/item/12359"
+          }
+        ],
+        "mode": "turnin",
+        "note": "锻造专业先向德罗泰恩了解「君王板甲的设计图」。按想学的部位提交瑟银锭，每行只换一张图纸。",
+        "source": "https://wuxianwow.com/quest/7656",
+        "group": "加基森 · 锻造图纸"
+      },
+      {
+        "questId": "7657",
+        "items": [
+          {
+            "id": "12359",
+            "name": "瑟银锭",
+            "qty": 50,
+            "source": "https://wuxianwow.com/item/12359"
+          }
+        ],
+        "mode": "turnin",
+        "note": "锻造专业先向德罗泰恩了解「君王板甲的设计图」。按想学的部位提交瑟银锭，每行只换一张图纸。",
+        "source": "https://wuxianwow.com/quest/7657",
+        "group": "加基森 · 锻造图纸"
+      },
+      {
+        "questId": "7658",
+        "items": [
+          {
+            "id": "12359",
+            "name": "瑟银锭",
+            "qty": 60,
+            "source": "https://wuxianwow.com/item/12359"
+          }
+        ],
+        "mode": "turnin",
+        "note": "锻造专业先向德罗泰恩了解「君王板甲的设计图」。按想学的部位提交瑟银锭，每行只换一张图纸。",
+        "source": "https://wuxianwow.com/quest/7658",
+        "group": "加基森 · 锻造图纸"
+      },
+      {
+        "questId": "7659",
+        "items": [
+          {
+            "id": "12359",
+            "name": "瑟银锭",
+            "qty": 20,
+            "source": "https://wuxianwow.com/item/12359"
+          }
+        ],
+        "mode": "turnin",
+        "note": "锻造专业先向德罗泰恩了解「君王板甲的设计图」。按想学的部位提交瑟银锭，每行只换一张图纸。",
+        "source": "https://wuxianwow.com/quest/7659",
+        "group": "加基森 · 锻造图纸"
+      },
+      {
+        "questId": "7795",
+        "items": [
+          {
+            "id": "14047",
+            "name": "符文布",
+            "qty": 60,
+            "source": "https://wuxianwow.com/item/14047"
+          }
+        ],
+        "mode": "turnin",
+        "note": "冲暴风城声望时选。向同一军需官完成毛料、丝绸和魔纹布捐献后，首次交 60 块符文布。",
+        "source": "https://wuxianwow.com/quest/7795",
+        "group": "主城 · 选做声望"
+      },
+      {
+        "questId": "7800",
+        "items": [
+          {
+            "id": "14047",
+            "name": "符文布",
+            "qty": 60,
+            "source": "https://wuxianwow.com/item/14047"
+          }
+        ],
+        "mode": "turnin",
+        "note": "冲达纳苏斯声望时选。向同一军需官完成毛料、丝绸和魔纹布捐献后，首次交 60 块符文布。",
+        "source": "https://wuxianwow.com/quest/7800",
+        "group": "主城 · 选做声望"
+      },
+      {
+        "questId": "7805",
+        "items": [
+          {
+            "id": "14047",
+            "name": "符文布",
+            "qty": 60,
+            "source": "https://wuxianwow.com/item/14047"
+          }
+        ],
+        "mode": "turnin",
+        "note": "冲铁炉堡矮人声望时选。向同一军需官完成毛料、丝绸和魔纹布捐献后，首次交 60 块符文布。",
+        "source": "https://wuxianwow.com/quest/7805",
+        "group": "主城 · 选做声望"
+      },
+      {
+        "questId": "7811",
+        "items": [
+          {
+            "id": "14047",
+            "name": "符文布",
+            "qty": 60,
+            "source": "https://wuxianwow.com/item/14047"
+          }
+        ],
+        "mode": "turnin",
+        "note": "冲诺莫瑞根流亡者声望时选。向同一军需官完成毛料、丝绸和魔纹布捐献后，首次交 60 块符文布。",
+        "source": "https://wuxianwow.com/quest/7811",
+        "group": "主城 · 选做声望"
+      },
+      {
+        "questId": "99194",
+        "items": [
+          {
+            "id": "14047",
+            "name": "符文布",
+            "qty": 60,
+            "source": "https://wuxianwow.com/item/14047"
+          }
+        ],
+        "mode": "turnin",
+        "note": "冲达拉然高阶会声望时选。向同一军需官完成毛料、丝绸和魔纹布捐献后，首次交 60 块符文布。",
+        "source": "https://everlookdb.com/quest/99194/a-donation-of-runecloth",
+        "group": "主城 · 选做声望"
+      },
+      {
+        "questId": "7796",
+        "items": [
+          {
+            "id": "14047",
+            "name": "符文布",
+            "qty": 20,
+            "source": "https://wuxianwow.com/item/14047"
+          }
+        ],
+        "mode": "turnin",
+        "note": "暴风城重复捐布。先在同一军需官处做完 60 块的首次捐献，每再交一次只需 20 块。",
+        "source": "https://wuxianwow.com/quest/7796",
+        "group": "主城 · 选做声望"
+      },
+      {
+        "questId": "7801",
+        "items": [
+          {
+            "id": "14047",
+            "name": "符文布",
+            "qty": 20,
+            "source": "https://wuxianwow.com/item/14047"
+          }
+        ],
+        "mode": "turnin",
+        "note": "达纳苏斯重复捐布。先在同一军需官处做完 60 块的首次捐献，每再交一次只需 20 块。",
+        "source": "https://wuxianwow.com/quest/7801",
+        "group": "主城 · 选做声望"
+      },
+      {
+        "questId": "7806",
+        "items": [
+          {
+            "id": "14047",
+            "name": "符文布",
+            "qty": 20,
+            "source": "https://wuxianwow.com/item/14047"
+          }
+        ],
+        "mode": "turnin",
+        "note": "铁炉堡矮人重复捐布。先在同一军需官处做完 60 块的首次捐献，每再交一次只需 20 块。",
+        "source": "https://wuxianwow.com/quest/7806",
+        "group": "主城 · 选做声望"
+      },
+      {
+        "questId": "7812",
+        "items": [
+          {
+            "id": "14047",
+            "name": "符文布",
+            "qty": 20,
+            "source": "https://wuxianwow.com/item/14047"
+          }
+        ],
+        "mode": "turnin",
+        "note": "诺莫瑞根流亡者重复捐布。先在同一军需官处做完 60 块的首次捐献，每再交一次只需 20 块。",
+        "source": "https://wuxianwow.com/quest/7812",
+        "group": "主城 · 选做声望"
+      }
+    ],
+    "steps": [
+      {
+        "kind": "route",
+        "id": "ungoro",
+        "note": "从塔纳利斯下盆地，沿路到马绍尔营地。收集水晶和营地委托可以一起做，想在 58 级打塑造者之台的队友可留些四色水晶。",
+        "questIds": [
+          "3881",
+          "4284"
+        ],
+        "source": "https://wow.blizzard.cn/news/24301455/index.html",
+        "leg": "卡利姆多野外线"
+      },
+      {
+        "kind": "route",
+        "id": "felwood",
+        "note": "在卡利姆多继续练级时，从安戈洛收尾后转往翡翠圣地，向北做到木喉隧道。接下来走冬泉谷；若已经和东部队约好，再改走下方相应的副本线。",
+        "questIds": [
+          "8460",
+          "5155",
+          "4441"
+        ],
+        "leg": "卡利姆多野外线"
+      },
+      {
+        "kind": "dungeon",
+        "id": "sunken_temple",
+        "note": "去悲伤沼泽前先查队友手里的神庙任务。已经做完塔纳利斯前置，或正要回东部王国时最合适。",
+        "pickup": "46 级可在羽月要塞接《沉没的神庙》，到塔纳利斯找玛尔冯做《石环》，再接《深入神庙》和《雕像群的秘密》。已经接到《进入阿塔哈卡神庙》的队友一并带上。",
+        "inside": "从悲伤沼泽湖中的神庙入口集合。先做哈卡祭坛、雕像一带的任务；带着暴风城委托的队友沿路捡阿塔莱石板。",
+        "handIn": "祭坛与神像任务在本内完成，别带着石环直接离队。暴风城的石板随回城交；继续东部路线的团友约在摩根的岗哨。",
+        "questIds": [
+          "3445",
+          "3444",
+          "3446",
+          "3447",
+          "1475"
+        ],
+        "source": "https://wuxianwow.com/quest/3446",
+        "leg": "东部队 · 悲伤沼泽"
+      },
+      {
+        "kind": "route",
+        "id": "searing-gorge",
+        "leg": "东部队 · 黑石山",
+        "note": "50–52 级在瑟银哨塔会合。有队就接工头悬赏和《绝密配方！》，进熔渣之池一起取头颅和设计图。上个阶段已经交完的团友可直接前往摩根的岗哨。",
+        "questIds": ["7701", "7722"],
+        "source": "https://wuxianwow.com/quest/7722"
+      },
+      {
+        "kind": "route",
+        "id": "burning",
+        "note": "准备打黑石深渊时，在摩根的岗哨接《黑龙的威胁》。前置要回湖畔镇和暴风城，当天只打黑铁矮人也可单领《好东西》。",
+        "questIds": [
+          "4182",
+          "4183",
+          "4286"
+        ],
+        "leg": "东部队 · 黑石山"
+      },
+      {
+        "kind": "dungeon",
+        "id": "blackrock_depths",
+        "note": "推荐从 52 级起分段打。第一次只走拘禁区，宝库留给有钥匙的队。",
+        "pickup": "摩根的岗哨找奥拉留斯接《好东西》（50 级）。48 级起可先走《黑龙的威胁》及《真正的主人》系列，有《温德索尔元帅》再约去牢房。",
+        "inside": "在黑石山会合，打拘禁区时顺手收黑铁挎包；有元帅任务，找到他就先对话。去宝库的团可另接 50 级的《山脉之心》，先清点全队的遗物宝箱钥匙。",
+        "handIn": "元帅的后续回摩根的岗哨，凑齐挎包也在那里交。选择宝库路线的队伍再到烈焰峰交山脉之心，余下时间做燃烧平原的野外线。",
+        "questIds": [
+          "4286",
+          "4182",
+          "4241",
+          "4123"
+        ],
+        "source": "https://wuxianwow.com/quest/4286",
+        "leg": "东部队 · 黑石山"
+      }
+    ]
+  },
+  {
+    "id": "level-55-60",
+    "name": "冬泉谷进海加尔，东西瘟疫接副本",
+    "min": 55,
+    "max": 60,
+    "summary": "野外主线从冬泉谷进海加尔。卡利姆多有队就选一座本；回东部时带上永望镇的报告，从冰风岗一路交到圣光之愿。",
+    "auctionPrep": [
+      {
+        "questId": "92433",
+        "items": [
+          {
+            "id": "250065",
+            "name": "美味雄鹿小汉堡",
+            "qty": 6,
+            "source": "https://wuxianwow.com/item/250065"
+          }
+        ],
+        "mode": "turnin",
+        "note": "在长者之野找赫纳兹·枪焰，按任务交六份汉堡成品。准备做烹饪图纸任务时带。",
+        "source": "https://wuxianwow.com/quest/92433",
+        "group": "海加尔山 · 长者之野"
+      },
+      {
+        "questId": "91564",
+        "items": [
+          {
+            "id": "10561",
+            "name": "秘银外壳",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/10561"
+          },
+          {
+            "id": "11590",
+            "name": "机械修理包",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/11590"
+          }
+        ],
+        "mode": "turnin",
+        "note": "工程学图纸任务。去长者之野找赫纳兹·枪焰交成品，工程师可先看是否要学该图纸。",
+        "source": "https://wuxianwow.com/quest/91564",
+        "group": "海加尔山 · 长者之野"
+      },
+      {
+        "questId": "92189",
+        "items": [
+          {
+            "id": "12404",
+            "name": "致密磨刀石",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/12404"
+          },
+          {
+            "id": "12644",
+            "name": "致密砂轮",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/12644"
+          }
+        ],
+        "mode": "turnin",
+        "note": "锻造图纸任务。去长者之野找特里格·铁手，磨刀石和砂轮分别要两块。",
+        "source": "https://wuxianwow.com/quest/92189",
+        "group": "海加尔山 · 长者之野"
+      },
+      {
+        "questId": "6026",
+        "items": [
+          {
+            "id": "12359",
+            "name": "瑟银锭",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/12359"
+          },
+          {
+            "id": "11128",
+            "name": "金棒",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/11128"
+          },
+          {
+            "id": "10562",
+            "name": "高爆炸弹",
+            "qty": 8,
+            "source": "https://wuxianwow.com/item/10562"
+          },
+          {
+            "id": "10560",
+            "name": "不牢固的扳机",
+            "qty": 8,
+            "source": "https://wuxianwow.com/item/10560"
+          }
+        ],
+        "mode": "turnin",
+        "note": "在圣光之愿礼拜堂把四样成品交给烟鬼拉鲁恩。扳机要买「不牢固的扳机」。",
+        "source": "https://wuxianwow.com/quest/6026",
+        "group": "东瘟疫之地"
+      },
+      {
+        "questId": "5801",
+        "items": [
+          {
+            "id": "12359",
+            "name": "瑟银锭",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/12359"
+          }
+        ],
+        "mode": "partial",
+        "note": "先做「昂贵的模具」取得骷髅钥匙模具。带两块瑟银锭去安戈洛火羽山熔岩旁铸造，再回西瘟疫交钥匙。",
+        "source": "https://wuxianwow.com/quest/5801",
+        "group": "通灵学院 · 钥匙"
+      },
+      {
+        "questId": "5247",
+        "items": [
+          {
+            "id": "12655",
+            "name": "魔化瑟银锭",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/12655"
+          }
+        ],
+        "mode": "partial",
+        "note": "做完上一段「历史的残片」后，另备恢复水晶 5 个和恐怖之水 1 瓶；水晶可在安戈洛北部水晶塔兑换。",
+        "source": "https://wuxianwow.com/quest/5247",
+        "group": "东瘟疫之地"
+      },
+      {
+        "questId": "97327",
+        "items": [
+          {
+            "id": "273050",
+            "name": "黑喉袋子",
+            "qty": 5,
+            "source": "https://wuxianwow.com/item/273050"
+          }
+        ],
+        "mode": "turnin",
+        "note": "首次交给艾萨拉的埃卡尔。五个袋子也可在副本里拾取，任务按上交的袋子计数。",
+        "source": "https://wuxianwow.com/quest/97327",
+        "group": "黑喉要塞"
+      },
+      {
+        "questId": "96246",
+        "items": [
+          {
+            "id": "273050",
+            "name": "黑喉袋子",
+            "qty": 5,
+            "source": "https://wuxianwow.com/item/273050"
+          }
+        ],
+        "mode": "turnin",
+        "note": "首次交过「黑喉袋子」后，打算再次兑换时再备五个，交给同一位埃卡尔。",
+        "source": "https://wuxianwow.com/quest/96246",
+        "group": "黑喉要塞"
+      },
+      {
+        "questId": "92067",
+        "items": [
+          {
+            "id": "249695",
+            "name": "沾染邪能的肉",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/249695"
+          }
+        ],
+        "mode": "turnin",
+        "note": "带一块肉进本，在后段找到食肉植物交付。可重复，每次用一块。",
+        "source": "https://wuxianwow.com/quest/92067",
+        "group": "黑喉要塞"
+      },
+      {
+        "questId": "1193",
+        "items": [
+          {
+            "id": "15994",
+            "name": "瑟银零件",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/15994"
+          },
+          {
+            "id": "3829",
+            "name": "冰霜之油",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/3829"
+          }
+        ],
+        "mode": "turnin",
+        "note": "带成品进厄运北，在斯里基克巡逻区域的损坏陷阱接交。想做贡品路线时备一套。",
+        "source": "https://wuxianwow.com/quest/1193",
+        "group": "厄运之槌 · 北区"
+      },
+      {
+        "questId": "5518",
+        "items": [
+          {
+            "id": "14048",
+            "name": "符文布卷",
+            "qty": 4,
+            "source": "https://wuxianwow.com/item/14048"
+          },
+          {
+            "id": "8170",
+            "name": "硬甲皮",
+            "qty": 8,
+            "source": "https://wuxianwow.com/item/8170"
+          },
+          {
+            "id": "14341",
+            "name": "符文线",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/14341"
+          }
+        ],
+        "mode": "partial",
+        "note": "进厄运北再拿食人魔鞣酸 1 份，和布、皮、线一并交给诺特。符文线也可在城内材料商购买。",
+        "source": "https://wuxianwow.com/quest/5518",
+        "group": "厄运之槌 · 北区"
+      },
+      {
+        "questId": "5519",
+        "items": [
+          {
+            "id": "14048",
+            "name": "符文布卷",
+            "qty": 4,
+            "source": "https://wuxianwow.com/item/14048"
+          },
+          {
+            "id": "8170",
+            "name": "硬甲皮",
+            "qty": 8,
+            "source": "https://wuxianwow.com/item/8170"
+          },
+          {
+            "id": "14341",
+            "name": "符文线",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/14341"
+          }
+        ],
+        "mode": "partial",
+        "note": "首次交过食人魔装后才开放。另取副本内的食人魔鞣酸 1 份，每次交一套材料。",
+        "source": "https://wuxianwow.com/quest/5519",
+        "group": "厄运之槌 · 北区"
+      },
+      {
+        "questId": "4742",
+        "items": [
+          {
+            "id": "12219",
+            "name": "原始晋升印章",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/12219"
+          }
+        ],
+        "mode": "partial",
+        "note": "印章可预买，另须取得燃棘、尖石、血斧三颗宝钻，交给维埃兰。",
+        "source": "https://wuxianwow.com/quest/4742",
+        "group": "黑石塔下层"
+      },
+      {
+        "questId": "5122",
+        "items": [
+          {
+            "id": "12845",
+            "name": "信仰奖章",
+            "qty": 1,
+            "source": "https://goldcap.gg/forever/cn/items/12845"
+          }
+        ],
+        "mode": "turnin",
+        "note": "从拍卖行买到奖章后仍要进斯坦索姆，到礼拜堂交给奥里克斯。副本内玛洛尔的保险箱也可开出。",
+        "source": "https://wuxianwow.com/quest/5122",
+        "group": "斯坦索姆"
+      },
+      {
+        "questId": "4801",
+        "items": [
+          {
+            "id": "12430",
+            "name": "霜刃魂精",
+            "qty": 3,
+            "source": "https://wuxianwow.com/item/12430"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先完成「玛艾里的容器」，在永望镇向巫医玛艾里兑换。每种魂精单独换，按所需效果只买对应的一种。",
+        "source": "https://wuxianwow.com/quest/4801",
+        "group": "冬泉谷 · 魂精兑换"
+      },
+      {
+        "questId": "4802",
+        "items": [
+          {
+            "id": "12431",
+            "name": "寒水魂精",
+            "qty": 3,
+            "source": "https://wuxianwow.com/item/12431"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先完成「玛艾里的容器」，在永望镇向巫医玛艾里兑换。每种魂精单独换，按所需效果只买对应的一种。",
+        "source": "https://wuxianwow.com/quest/4802",
+        "group": "冬泉谷 · 魂精兑换"
+      },
+      {
+        "questId": "4803",
+        "items": [
+          {
+            "id": "12432",
+            "name": "碎齿魂精",
+            "qty": 3,
+            "source": "https://wuxianwow.com/item/12432"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先完成「玛艾里的容器」，在永望镇向巫医玛艾里兑换。每种魂精单独换，按所需效果只买对应的一种。",
+        "source": "https://wuxianwow.com/quest/4803",
+        "group": "冬泉谷 · 魂精兑换"
+      },
+      {
+        "questId": "4804",
+        "items": [
+          {
+            "id": "12434",
+            "name": "冰风魂精",
+            "qty": 3,
+            "source": "https://wuxianwow.com/item/12434"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先完成「玛艾里的容器」，在永望镇向巫医玛艾里兑换。每种魂精单独换，按所需效果只买对应的一种。",
+        "source": "https://wuxianwow.com/quest/4804",
+        "group": "冬泉谷 · 魂精兑换"
+      },
+      {
+        "questId": "4805",
+        "items": [
+          {
+            "id": "12435",
+            "name": "冰草魂精",
+            "qty": 3,
+            "source": "https://wuxianwow.com/item/12435"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先完成「玛艾里的容器」，在永望镇向巫医玛艾里兑换。每种魂精单独换，按所需效果只买对应的一种。",
+        "source": "https://wuxianwow.com/quest/4805",
+        "group": "冬泉谷 · 魂精兑换"
+      },
+      {
+        "questId": "4806",
+        "items": [
+          {
+            "id": "12436",
+            "name": "霜槌魂精",
+            "qty": 3,
+            "source": "https://wuxianwow.com/item/12436"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先完成「玛艾里的容器」，在永望镇向巫医玛艾里兑换。每种魂精单独换，按所需效果只买对应的一种。",
+        "source": "https://wuxianwow.com/quest/4806",
+        "group": "冬泉谷 · 魂精兑换"
+      },
+      {
+        "questId": "4807",
+        "items": [
+          {
+            "id": "12433",
+            "name": "枭兽魂精",
+            "qty": 3,
+            "source": "https://wuxianwow.com/item/12433"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先完成「玛艾里的容器」，在永望镇向巫医玛艾里兑换。每种魂精单独换，按所需效果只买对应的一种。",
+        "source": "https://wuxianwow.com/quest/4807",
+        "group": "冬泉谷 · 魂精兑换"
+      },
+      {
+        "questId": "5218",
+        "items": [
+          {
+            "id": "14047",
+            "name": "符文布",
+            "qty": 4,
+            "source": "https://wuxianwow.com/item/14047"
+          }
+        ],
+        "mode": "partial",
+        "note": "解锁这座农场的锅后才用。每次除符文布外还要奥术催化剂×1、骨质分离素×6；催化剂向营地的化学家取得。",
+        "source": "https://wuxianwow.com/quest/5218",
+        "group": "西瘟疫 · 瘟疫之锅"
+      },
+      {
+        "questId": "5221",
+        "items": [
+          {
+            "id": "14047",
+            "name": "符文布",
+            "qty": 4,
+            "source": "https://wuxianwow.com/item/14047"
+          }
+        ],
+        "mode": "partial",
+        "note": "解锁这座农场的锅后才用。每次除符文布外还要奥术催化剂×1、细胞增强剂×5；催化剂向营地的化学家取得。",
+        "source": "https://wuxianwow.com/quest/5221",
+        "group": "西瘟疫 · 瘟疫之锅"
+      },
+      {
+        "questId": "5224",
+        "items": [
+          {
+            "id": "14047",
+            "name": "符文布",
+            "qty": 4,
+            "source": "https://wuxianwow.com/item/14047"
+          }
+        ],
+        "mode": "partial",
+        "note": "解锁这座农场的锅后才用。每次除符文布外还要奥术催化剂×1、细胞增强剂×5；催化剂向营地的化学家取得。",
+        "source": "https://wuxianwow.com/quest/5224",
+        "group": "西瘟疫 · 瘟疫之锅"
+      },
+      {
+        "questId": "5227",
+        "items": [
+          {
+            "id": "14047",
+            "name": "符文布",
+            "qty": 4,
+            "source": "https://wuxianwow.com/item/14047"
+          }
+        ],
+        "mode": "partial",
+        "note": "解锁这座农场的锅后才用。每次除符文布外还要奥术催化剂×1、外膜震荡体×4；催化剂向营地的化学家取得。",
+        "source": "https://wuxianwow.com/quest/5227",
+        "group": "西瘟疫 · 瘟疫之锅"
+      },
+      {
+        "questId": "7483",
+        "items": [
+          {
+            "id": "18332",
+            "name": "急速圣典",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/18332"
+          },
+          {
+            "id": "18335",
+            "name": "原始黑钻石",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/18335"
+          },
+          {
+            "id": "14344",
+            "name": "大块魔光碎片",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/14344"
+          }
+        ],
+        "mode": "partial",
+        "note": "先完成联盟「精灵的传说」。选好附魔后，再自己收集英雄之血×2，到图书馆交博学者莱德罗斯。",
+        "source": "https://wuxianwow.com/quest/7483",
+        "group": "厄运之槌 · 圣典附魔"
+      },
+      {
+        "questId": "7484",
+        "items": [
+          {
+            "id": "18333",
+            "name": "专注圣典",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/18333"
+          },
+          {
+            "id": "18335",
+            "name": "原始黑钻石",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/18335"
+          },
+          {
+            "id": "14344",
+            "name": "大块魔光碎片",
+            "qty": 4,
+            "source": "https://wuxianwow.com/item/14344"
+          }
+        ],
+        "mode": "partial",
+        "note": "先完成联盟「精灵的传说」。选好附魔后，再自己收集暗影之皮×2，到图书馆交博学者莱德罗斯。",
+        "source": "https://wuxianwow.com/quest/7484",
+        "group": "厄运之槌 · 圣典附魔"
+      },
+      {
+        "questId": "7485",
+        "items": [
+          {
+            "id": "18334",
+            "name": "防护圣典",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/18334"
+          },
+          {
+            "id": "18335",
+            "name": "原始黑钻石",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/18335"
+          },
+          {
+            "id": "14344",
+            "name": "大块魔光碎片",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/14344"
+          }
+        ],
+        "mode": "partial",
+        "note": "先完成联盟「精灵的传说」。选好附魔后，再自己收集磨损的憎恶缝合线×1，到图书馆交博学者莱德罗斯。",
+        "source": "https://wuxianwow.com/quest/7485",
+        "group": "厄运之槌 · 圣典附魔"
+      },
+      {
+        "questId": "7498",
+        "items": [
+          {
+            "id": "18356",
+            "name": "迦罗娜：潜行与诡计研究",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/18356"
+          }
+        ],
+        "mode": "turnin",
+        "note": "潜行者可用。买到对应书籍后，从背包接任务，带进厄运图书馆交给博学者基尔达斯。",
+        "source": "https://wuxianwow.com/quest/7498",
+        "group": "厄运之槌 · 职业书籍"
+      },
+      {
+        "questId": "7499",
+        "items": [
+          {
+            "id": "18357",
+            "name": "防御宝典",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/18357"
+          }
+        ],
+        "mode": "turnin",
+        "note": "战士可用。买到对应书籍后，从背包接任务，带进厄运图书馆交给博学者基尔达斯。",
+        "source": "https://wuxianwow.com/quest/7499",
+        "group": "厄运之槌 · 职业书籍"
+      },
+      {
+        "questId": "7500",
+        "items": [
+          {
+            "id": "18358",
+            "name": "奥法师的食谱",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/18358"
+          }
+        ],
+        "mode": "turnin",
+        "note": "法师可用。买到对应书籍后，从背包接任务，带进厄运图书馆交给博学者基尔达斯。",
+        "source": "https://wuxianwow.com/quest/7500",
+        "group": "厄运之槌 · 职业书籍"
+      },
+      {
+        "questId": "7501",
+        "items": [
+          {
+            "id": "18359",
+            "name": "圣光之力",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/18359"
+          }
+        ],
+        "mode": "turnin",
+        "note": "圣骑士可用。买到对应书籍后，从背包接任务，带进厄运图书馆交给博学者麦库斯。",
+        "source": "https://wuxianwow.com/quest/7501",
+        "group": "厄运之槌 · 职业书籍"
+      },
+      {
+        "questId": "7502",
+        "items": [
+          {
+            "id": "18360",
+            "name": "束缚之影",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/18360"
+          }
+        ],
+        "mode": "turnin",
+        "note": "术士可用。买到对应书籍后，从背包接任务，带进厄运图书馆交给博学者麦库斯。",
+        "source": "https://wuxianwow.com/quest/7502",
+        "group": "厄运之槌 · 职业书籍"
+      },
+      {
+        "questId": "7503",
+        "items": [
+          {
+            "id": "18361",
+            "name": "最伟大的猎手",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/18361"
+          }
+        ],
+        "mode": "turnin",
+        "note": "猎人可用。买到对应书籍后，从背包接任务，带进厄运图书馆交给博学者麦库斯。",
+        "source": "https://wuxianwow.com/quest/7503",
+        "group": "厄运之槌 · 职业书籍"
+      },
+      {
+        "questId": "7504",
+        "items": [
+          {
+            "id": "18362",
+            "name": "光明不会告诉你的事情",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/18362"
+          }
+        ],
+        "mode": "turnin",
+        "note": "牧师可用。买到对应书籍后，从背包接任务，带进厄运图书馆交给博学者亚沃。",
+        "source": "https://wuxianwow.com/quest/7504",
+        "group": "厄运之槌 · 职业书籍"
+      },
+      {
+        "questId": "7505",
+        "items": [
+          {
+            "id": "18363",
+            "name": "你与冰霜震击",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/18363"
+          }
+        ],
+        "mode": "turnin",
+        "note": "萨满祭司可用。买到对应书籍后，从背包接任务，带进厄运图书馆交给博学者亚沃。",
+        "source": "https://wuxianwow.com/quest/7505",
+        "group": "厄运之槌 · 职业书籍"
+      },
+      {
+        "questId": "7506",
+        "items": [
+          {
+            "id": "18364",
+            "name": "翡翠梦境",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/18364"
+          }
+        ],
+        "mode": "turnin",
+        "note": "德鲁伊可用。买到对应书籍后，从背包接任务，带进厄运图书馆交给博学者亚沃。",
+        "source": "https://wuxianwow.com/quest/7506",
+        "group": "厄运之槌 · 职业书籍"
+      },
+      {
+        "questId": "7507",
+        "items": [
+          {
+            "id": "18401",
+            "name": "诺斯特罗的屠龙技术纲要",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/18401"
+          }
+        ],
+        "mode": "turnin",
+        "note": "战士、圣骑士可用。买到对应书籍后，从背包接任务，带进厄运图书馆交给博学者莱德罗斯。",
+        "source": "https://wuxianwow.com/quest/7507",
+        "group": "厄运之槌 · 职业书籍"
+      },
+      {
+        "questId": "5166",
+        "items": [
+          {
+            "id": "12607",
+            "name": "闪亮的彩色龙鳞",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/12607"
+          }
+        ],
+        "mode": "partial",
+        "note": "完成「游荡者目录」后按部位选。另须取得多彩龙鳞×1、英雄之血×10、磨损的憎恶缝合线×10。",
+        "source": "https://wuxianwow.com/quest/5166",
+        "group": "西瘟疫 · 多彩装备"
+      },
+      {
+        "questId": "5167",
+        "items": [
+          {
+            "id": "12607",
+            "name": "闪亮的彩色龙鳞",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/12607"
+          }
+        ],
+        "mode": "partial",
+        "note": "完成「游荡者目录」后按部位选。另须取得多彩龙鳞×1、英雄之血×10、暗影之皮×5。",
+        "source": "https://wuxianwow.com/quest/5167",
+        "group": "西瘟疫 · 多彩装备"
+      },
+      {
+        "questId": "5124",
+        "items": [
+          {
+            "id": "12655",
+            "name": "魔化瑟银锭",
+            "qty": 6,
+            "source": "https://wuxianwow.com/item/12655"
+          },
+          {
+            "id": "7078",
+            "name": "火焰精华",
+            "qty": 2,
+            "source": "https://wuxianwow.com/item/7078"
+          },
+          {
+            "id": "7910",
+            "name": "星光红宝石",
+            "qty": 4,
+            "source": "https://wuxianwow.com/item/7910"
+          }
+        ],
+        "mode": "partial",
+        "note": "完成「火热的死亡」并持有未淬火的板甲护手，再向永望镇的玛雷弗斯·暗锤交材料。",
+        "source": "https://wuxianwow.com/quest/5124",
+        "group": "冬泉谷 · 锻造"
+      },
+      {
+        "questId": "97168",
+        "items": [
+          {
+            "id": "12800",
+            "name": "艾泽拉斯钻石",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/12800"
+          },
+          {
+            "id": "18335",
+            "name": "原始黑钻石",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/18335"
+          }
+        ],
+        "mode": "turnin",
+        "note": "58 级联盟矮人萨满的通灵学院前置。两颗钻石直接交给铁炉堡的埃尔德伦·风暴破坏者。",
+        "source": "https://wuxianwow.com/quest/97168",
+        "group": "职业任务 · 萨满祭司"
+      },
+      {
+        "questId": "7642",
+        "items": [
+          {
+            "id": "8836",
+            "name": "阿尔萨斯之泪",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/8836"
+          },
+          {
+            "id": "14047",
+            "name": "符文布",
+            "qty": 40,
+            "source": "https://wuxianwow.com/item/14047"
+          },
+          {
+            "id": "12360",
+            "name": "奥金锭",
+            "qty": 6,
+            "source": "https://wuxianwow.com/item/12360"
+          }
+        ],
+        "mode": "partial",
+        "note": "60 级圣骑士坐骑线。另带斯坦索姆圣水 5 瓶和 150 金币，交给暴风城矮人区的格瑞曼德。",
+        "source": "https://wuxianwow.com/quest/7642",
+        "group": "满级 · 圣骑士坐骑"
+      },
+      {
+        "questId": "7645",
+        "items": [
+          {
+            "id": "13724",
+            "name": "可口的魔法点心",
+            "qty": 20,
+            "source": "https://wuxianwow.com/item/13724"
+          }
+        ],
+        "mode": "turnin",
+        "note": "做到南海镇这一环，除点心还需 50 金币。可口的魔法点心也可从银色黎明商人处购买。",
+        "source": "https://wuxianwow.com/quest/7645",
+        "group": "满级 · 圣骑士坐骑"
+      },
+      {
+        "questId": "7646",
+        "items": [
+          {
+            "id": "12800",
+            "name": "艾泽拉斯钻石",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/12800"
+          },
+          {
+            "id": "18335",
+            "name": "原始黑钻石",
+            "qty": 1,
+            "source": "https://wuxianwow.com/item/18335"
+          }
+        ],
+        "mode": "turnin",
+        "note": "做到暴风城大教堂的预言水晶球这一步，再交给格雷森公爵。",
+        "source": "https://wuxianwow.com/quest/7646",
+        "group": "满级 · 圣骑士坐骑"
+      },
+      {
+        "questId": "7626",
+        "items": [
+          {
+            "id": "9264",
+            "name": "暗影之力药剂",
+            "qty": 10,
+            "source": "https://wuxianwow.com/item/9264"
+          }
+        ],
+        "mode": "turnin",
+        "note": "60 级术士坐骑线。先完成「戈瑟奇·邪眼」，随后把这一步的成品交到燃烧平原。",
+        "source": "https://wuxianwow.com/quest/7626",
+        "group": "满级 · 术士坐骑"
+      },
+      {
+        "questId": "7627",
+        "items": [
+          {
+            "id": "14344",
+            "name": "大块魔光碎片",
+            "qty": 6,
+            "source": "https://wuxianwow.com/item/14344"
+          },
+          {
+            "id": "11370",
+            "name": "黑铁矿石",
+            "qty": 25,
+            "source": "https://wuxianwow.com/item/11370"
+          }
+        ],
+        "mode": "turnin",
+        "note": "60 级术士坐骑线。先完成「戈瑟奇·邪眼」，随后把这一步的成品交到燃烧平原。",
+        "source": "https://wuxianwow.com/quest/7627",
+        "group": "满级 · 术士坐骑"
+      },
+      {
+        "questId": "7628",
+        "items": [
+          {
+            "id": "15416",
+            "name": "黑龙鳞片",
+            "qty": 35,
+            "source": "https://wuxianwow.com/item/15416"
+          }
+        ],
+        "mode": "turnin",
+        "note": "60 级术士坐骑线。先完成「戈瑟奇·邪眼」，随后把这一步的成品交到燃烧平原。",
+        "source": "https://wuxianwow.com/quest/7628",
+        "group": "满级 · 术士坐骑"
+      },
+      {
+        "questId": "7630",
+        "items": [
+          {
+            "id": "12360",
+            "name": "奥金锭",
+            "qty": 3,
+            "source": "https://wuxianwow.com/item/12360"
+          }
+        ],
+        "mode": "turnin",
+        "note": "先分别交齐铃、车轮和蜡烛三步的材料，再向戈瑟奇·邪眼交奥金锭。",
+        "source": "https://wuxianwow.com/quest/7630",
+        "group": "满级 · 术士坐骑"
+      }
+    ],
+    "steps": [
+      {
+        "kind": "route",
+        "id": "winterspring",
+        "note": "55 级在永望镇为《寒冬荒野的伪装》备 5 张奇美拉毛皮、5 根巨枭羽毛。领好药水再向南穿暗语峡谷，精英密集处和团友同行。",
+        "questIds": [
+          "92859",
+          "3783"
+        ],
+        "source": "https://www.wowdb.cn/forever/quest-92859.html",
+        "leg": "冬泉谷进海加尔"
+      },
+      {
+        "kind": "route",
+        "id": "hyjal",
+        "note": "从暗语峡谷进海加尔，先找隐士洞穴的凯萨拉斯（73.3，81.7）。先收种子和鸟蛋，回去接炖肉任务，再收鹿肉与块茎；交完敬意仪式可沿山麓去古树据点。",
+        "questIds": [
+          "95568",
+          "95569",
+          "94479",
+          "93759",
+          "95611",
+          "90487",
+          "96796"
+        ],
+        "source": "https://wow.blizzard.cn/news/24315643/",
+        "leg": "冬泉谷进海加尔"
+      },
+      {
+        "kind": "dungeon",
+        "id": "blackmaw_hold",
+        "note": "55 级以后有五人队时，可从海加尔野外任务转往艾萨拉黑喉要塞。",
+        "pickup": "在艾萨拉找埃卡尔接《黑喉袋子》（55 级）。《撕裂之爪，刺骨之牙》45 级可接；要做《追根溯源》，还需先从指挥官真歌的引导去过达纳苏斯。",
+        "inside": "从艾萨拉北部的大门进入黑喉要塞。先和队友定下要走的分支，带着根帽任务的队友沿洞壁采集，袋子和首领目标按日志分头核对。",
+        "handIn": "埃卡尔和奥汀克的委托回艾萨拉交。根帽需交达纳苏斯，可等回城再去；野外继续向海加尔西部岗哨推进。",
+        "questIds": [
+          "97327",
+          "92069",
+          "92345",
+          "92344"
+        ],
+        "source": "https://wow.blizzard.cn/news/24301455/index.html",
+        "leg": "卡利姆多约本 · 二选一"
+      },
+      {
+        "kind": "dungeon",
+        "id": "shapers_terrace",
+        "note": "58 级后若队友在卡利姆多南部集合，可选安戈洛北部的塑造者之台。",
+        "pickup": "55 级起在铁炉堡探险者大厅找索里奥斯馆长接《挖掘场的恐慌》《绘制前路》。每个人自己领好绘图工具包，再去安戈洛北部集合。",
+        "inside": "在入口营地读被啃过的日记。沿途使用绘图工具，打暴掠龙找遗页；计划开水晶面板的队伍先在环形山备好能量水晶。",
+        "handIn": "三项带回铁炉堡探险者大厅集中交。回东部王国时，可接着走冰风岗和圣光之愿礼拜堂。",
+        "questIds": [
+          "95924",
+          "95925",
+          "95790"
+        ],
+        "source": "https://wow.blizzard.cn/news/24301455/index.html",
+        "leg": "卡利姆多约本 · 二选一",
+        "alternative": true
+      },
+      {
+        "kind": "route",
+        "id": "wpl",
+        "note": "回东部时把永望镇的报告带到冰风岗。等待队友时逐座清农场，交了样本再领下一只瓶；计划去通灵学院的队友同时查钥匙线。",
+        "questIds": [
+          "6028",
+          "5215",
+          "5216",
+          "5217",
+          "5533",
+          "5537"
+        ],
+        "leg": "东西瘟疫穿插"
+      },
+      {
+        "kind": "dungeon",
+        "id": "scholomance",
+        "note": "58 级左右约西瘟疫的通灵队，先和队友确认凯尔达隆门怎么开。",
+        "pickup": "冰风岗可接《巴罗夫家族的宝藏》（52 级）；在凯尔达隆岛找艾瓦接教授任务（55 级）。若队友已到东瘟疫礼拜堂，顺便接贝蒂娜的《瘟疫之龙》（55 级）。",
+        "inside": "去凯尔达隆岛进学院。进本前各自核对地契；有教授任务的队员击败教授后，还要烧掉两人的遗骸。",
+        "handIn": "岛上先向艾瓦交教授任务；地契回冰风岗交。带龙崽委托的队友随下趟东瘟疫行程到礼拜堂交。",
+        "questIds": [
+          "5343",
+          "5382",
+          "5529"
+        ],
+        "source": "https://wuxianwow.com/quest/5343",
+        "leg": "东西瘟疫穿插"
+      },
+      {
+        "kind": "route",
+        "id": "epl",
+        "note": "从西瘟疫地面向东，先在河岸找提里奥，把恶魔之犬、血染的天空、腐肉虫一起接上。一路到圣光之愿礼拜堂，交永望镇带来的公爵委托并补斯坦索姆任务。",
+        "questIds": [
+          "5542",
+          "5543",
+          "5544",
+          "6030"
+        ],
+        "leg": "东西瘟疫穿插"
+      },
+      {
+        "kind": "dungeon",
+        "id": "stratholme_main",
+        "note": "58 级左右在礼拜堂约正门血色区。组侧门亡灵区的团友可直接看下一项。",
+        "pickup": "55 级起在礼拜堂找公爵接《档案管理员》、找烟鬼拉鲁恩接《了不起的艾兹拉·格里姆》。",
+        "inside": "从正门进城，经过烟草店搜香烟；到血色区击败档案管理员，记得烧毁档案。",
+        "handIn": "两项都回礼拜堂交。有后续先留日志，队伍解散后继续清达隆郡和河岸的目标。",
+        "questIds": [
+          "5251",
+          "5214"
+        ],
+        "source": "https://wuxianwow.com/quest/5251",
+        "leg": "东西瘟疫穿插"
+      },
+      {
+        "kind": "dungeon",
+        "id": "stratholme_service",
+        "note": "58–60 级的另一趟走侧门亡灵区。两区各有任务，只约一趟时先统一入口与开门方式。",
+        "pickup": "55 级起在礼拜堂找贝蒂娜接《血肉不会撒谎》。只有完成这一步后，才有后续的《活跃的探子》。",
+        "inside": "从侧门赴亡灵区，沿路捡够瘟疫肉块。队里有后续的成员，出发前各自查好要拾的材料。",
+        "handIn": "回礼拜堂交肉块，再决定下次是否接续。离 60 还有距离，可回海加尔接工坊、西部哨站或长者一带的后续。",
+        "questIds": [
+          "5212",
+          "5213"
+        ],
+        "source": "https://wuxianwow.com/quest/5212",
+        "leg": "东西瘟疫穿插",
+        "alternative": true
+      }
+    ]
+  }
+]
